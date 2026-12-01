@@ -83,6 +83,17 @@ for sv in sorted(set(re.findall(r'serviceName="([^"]+)"', TXT))):
         just="nome de servico legitimo; a fonte lista a acao sobre o conjunto, nao o nome isolado (proposta)")
 
 
+# Tabela 2 (J-08): ferramentas freeware/open source reutilizadas por afiliados; ID conforme a propria tabela
+T2 = [("Chocolatey", "T1072"), ("FileZilla", "T1071.002"), ("Impacket", "S0357"),
+      ("MEGA Ltd MegaSync", "T1567.002"), ("Microsoft Sysinternals ProcDump", "T1003.001"),
+      ("Microsoft Sysinternals PsExec", "S0029"), ("Mimikatz", "S0002"), ("Ngrok", "S0508"),
+      ("PuTTY Link (Plink)", "T1572"), ("Rclone", "S1040"), ("SoftPerfect Network Scanner", "T1046"),
+      ("Splashtop", "T1021.001"), ("WinSCP", "T1048")]
+for nome, idt in T2:
+    add("FERRAMENTA_CITADA", nome, "Tabela 2 da fonte: ferramenta legitima reutilizada por afiliados",
+        tec=idt, disc="baixo",
+        just="a fonte a classifica como ferramenta legitima (freeware/open source) reutilizada por afiliados")
+
 df = pd.DataFrame(L)
 df.insert(0, "id_ioc", [f"I-{i + 1:04d}" for i in range(len(df))])
 df["confere_na_fonte"] = df.valor.map(lambda v: "sim" if sem_esp(v) in ALVO else "NAO")

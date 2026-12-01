@@ -1,0 +1,16 @@
+id_entidade,objeto,data_iso,natureza,na_linha_do_tempo,observacao,url_origem
+E-0015,J-07,2025-02-05,metadado_fonte,sim,S1202 Created,https://attack.mitre.org/software/S1202/
+E-0016,J-03,2024-05-07,metadado_fonte,sim,publicacao NCA (rodape),https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned
+E-0017,J-02,2024-02-20,metadado_fonte,sim,publicacao NCA (rodape),https://www.nationalcrimeagency.gov.uk/news/nca-leads-international-investigation-targeting-worlds-most-harmful-ransomware-group
+E-0018,J-07,2025-10-21,metadado_fonte,sim,S1202 Last Modified,https://attack.mitre.org/software/S1202/
+E-0019,J-06,2022-04-01,evento_citado,sim,"inicio de periodo estatistico, segundo CISA",https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a
+E-0020,J-06,2023-04-21,evento_citado,sim,"atividade mais recente (AU), segundo CISA",https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a
+E-0021,J-04,2024-02-20,metadado_fonte,sim,publicacao DOJ,https://home.treasury.gov/news/press-releases/jy2326;https://www.justice.gov/archives/opa/pr/us-and-uk-disrupt-lockbit-ransomware-variant
+E-0021,J-05,2024-02-20,evento_citado,sim,"anuncio do Dept. de Estado em 20/02/2024, segundo o Tesouro",https://home.treasury.gov/news/press-releases/jy2326;https://www.justice.gov/archives/opa/pr/us-and-uk-disrupt-lockbit-ransomware-variant
+E-0022,J-07,2025-02-05,referencia_citada,nao,data de acesso de referencia do MITRE,https://attack.mitre.org/software/S1202/
+E-0023,J-04,2025-02-06,metadado_fonte,sim,revisao da pagina DOJ (Updated),https://www.justice.gov/archives/opa/pr/us-and-uk-disrupt-lockbit-ransomware-variant
+E-0024,J-06,2020-01-05,evento_citado,sim,"primeira atividade nos EUA, segundo CISA",https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a
+E-0025,J-06,2023-06-14,metadado_fonte,sim,Release Date CISA,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a
+E-0026,J-06,2023-03-31,evento_citado,sim,"fim de periodo estatistico, segundo CISA",https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a
+E-0027,J-06,2023-05-25,evento_citado,sim,"atividade mais recente (EUA), segundo CISA",https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a
+E-0028,J-05,2024-05-07,metadado_fonte,sim,publicacao Tesouro,https://home.treasury.gov/news/press-releases/jy2326
