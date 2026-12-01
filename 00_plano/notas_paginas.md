@@ -22,3 +22,8 @@ view_count = 895
 like_count = 2
 coleta_utc = 2026-12-01T02:42:43Z
 
+## Imagem J-03_img01.jpg
+- Identidade da pessoa na foto: segundo a legenda da NCA em J-03 ("Khoroshev (pictured)").
+  Não verificada de forma independente. Nenhuma comparação facial foi feita.
+- Descrição visual (analista, a confirmar olhando o arquivo): [o que você vê, sem identificar ninguém].
+- Metadados (ExifTool): [há ou não; campos].
