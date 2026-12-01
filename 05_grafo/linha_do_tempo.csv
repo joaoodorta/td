@@ -1,0 +1,16 @@
+data_iso,objeto,natureza,observacao
+2020-01-05,J-06,evento_citado,"primeira atividade nos EUA, segundo CISA"
+2022-04-01,J-06,evento_citado,"inicio de periodo estatistico, segundo CISA"
+2023-03-31,J-06,evento_citado,"fim de periodo estatistico, segundo CISA"
+2023-04-21,J-06,evento_citado,"atividade mais recente (AU), segundo CISA"
+2023-05-25,J-06,evento_citado,"atividade mais recente (EUA), segundo CISA"
+2023-06-14,J-06,metadado_fonte,Release Date CISA
+2024-02-20,J-02,metadado_fonte,publicacao NCA (rodape)
+2024-02-20,J-04,metadado_fonte,publicacao DOJ
+2024-02-20,J-05,evento_citado,"anuncio do Dept. de Estado em 20/02/2024, segundo o Tesouro"
+2024-02-29,J-01,metadado_fonte,publicacao do video no YouTube (upload_date do yt-dlp)
+2024-05-07,J-03,metadado_fonte,publicacao NCA (rodape)
+2024-05-07,J-05,metadado_fonte,publicacao Tesouro
+2025-02-05,J-07,metadado_fonte,S1202 Created
+2025-02-06,J-04,metadado_fonte,revisao da pagina DOJ (Updated)
+2025-10-21,J-07,metadado_fonte,S1202 Last Modified
