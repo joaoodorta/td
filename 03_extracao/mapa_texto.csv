@@ -1,0 +1,7 @@
+objeto,txt,origem,sha256_origem,url_origem
+J-02,03_extracao/texto/J-02.txt,01_brutos/paginas/J-02.pdf,41074b6d92503bf4640f1d60ad47feec23f1b287845d7652a964807a8ab700c3,https://www.nationalcrimeagency.gov.uk/news/nca-leads-international-investigation-targeting-worlds-most-harmful-ransomware-group
+J-03,03_extracao/texto/J-03.txt,01_brutos/paginas/J-03.pdf,dd2221f29746ccb365459c963cd430fb56b050dbd4e630b2e725c4b7e029c506,https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned
+J-04,03_extracao/texto/J-04.txt,01_brutos/paginas/J-04.pdf,520cc56e5f67cf629cf3d233d8e23c513e1a96ae328927f6f0147cc017be23df,https://www.justice.gov/archives/opa/pr/us-and-uk-disrupt-lockbit-ransomware-variant
+J-05,03_extracao/texto/J-05.txt,01_brutos/paginas/J-05.html,8c384b3a205ca75da3044620d017524de5ffa2f8f2d0fabebb4396449ea7998c,https://home.treasury.gov/news/press-releases/jy2326
+J-06,03_extracao/texto/J-06.txt,01_brutos/paginas/J-06.html,1dcd72349bb26e0a5595a160237558d70228c631751423438faf9e62494ae505,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a
+J-07,03_extracao/texto/J-07.txt,01_brutos/paginas/J-07.html,0f01429f4118a566a6654dac76c88eb9db00c23cf172f361b0ac958d3f0173d0,https://attack.mitre.org/software/S1202/

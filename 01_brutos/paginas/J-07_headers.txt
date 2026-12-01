@@ -1,0 +1,23 @@
+HTTP/2 200 
+server: GitHub.com
+content-type: text/html; charset=utf-8
+last-modified: Thu, 05 Nov 2026 17:42:55 GMT
+access-control-allow-origin: *
+etag: "6aecc01f-16dda"
+expires: Tue, 01 Dec 2026 02:40:59 GMT
+cache-control: max-age=600
+x-proxy-cache: MISS
+x-github-request-id: DD24:B10DF:70750:7E130:6B0E3163
+x-github-edge-region: brazilsouth
+accept-ranges: bytes
+age: 0
+date: Tue, 01 Dec 2026 02:30:59 GMT
+via: 1.1 varnish
+x-served-by: cache-gru-sbgr1930026-GRU
+x-cache: MISS
+x-cache-hits: 0
+x-timer: S1796092259.394647,VS0,VE165
+vary: Accept-Encoding
+x-fastly-request-id: 711b3e7c3414ed86870724cc5a23e733915ed8fd
+content-length: 93658
+

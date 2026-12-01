@@ -1,0 +1,6 @@
+id_caso,cenario,tipo,valor_neutralizado,onde_encontrado,origem_do_dado,discriminante,nivel_confianca,justificativa
+S-01,A_convergente,TECNICA,T1486,equipamento corporativo (hipotetico),SINTETICO,baixo,Possivel,"valor consta em fonte publica (J-06;J-07); compativel, sem prova de autoria"
+S-02,A_convergente,TECNICA,T1490,equipamento corporativo (hipotetico),SINTETICO,baixo,Possivel,"valor consta em fonte publica (J-06;J-07); compativel, sem prova de autoria"
+S-03,A_convergente,TECNICA,T1489,equipamento corporativo (hipotetico),SINTETICO,baixo,Possivel,"valor consta em fonte publica (J-06;J-07); compativel, sem prova de autoria"
+S-04,B_imitacao,DOMINIO,resgate-exemplo[.]invalid,nota de resgate (hipotetico),SINTETICO,alto,Inconclusivo,valor nao consta nas fontes preservadas; ausencia nao exclui nem sustenta atribuicao
+S-05,B_imitacao,HASH_SHA256,0000000000000000000000000000000000000000000000000000000000000000,amostra inexistente (hipotetico),SINTETICO,alto,Inconclusivo,valor nao consta nas fontes preservadas; ausencia nao exclui nem sustenta atribuicao

@@ -1,0 +1,20 @@
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+server: AmazonS3
+last-modified: Thu, 19 Nov 2026 00:04:57 GMT
+etag: W/"bdb21da4ffbbb5697c818b4746b73b57"
+x-xss-protection: 1; mode=block
+x-frame-options: DENY
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-amz-cf-pop: MIA50-P1
+x-amz-cf-id: zENL5t3ogGJ9mKer2GecwcEGaO9dMw42_0Qgmp_9soVmMyC4xX-8JA==
+x-akamai-transformed: 9 17276 0 pmb=mRUM,1
+date: Tue, 01 Dec 2026 02:30:45 GMT
+server-timing: cdn-cache; desc=REVALIDATE
+server-timing: edge; dur=9122
+server-timing: origin; dur=121
+alt-svc: h3=":443"; ma=93600
+strict-transport-security: max-age=31536000 ; includeSubDomains ; preload
+server-timing: ak_p; desc="1796092236187_400416721_2234494735_924284_7484_7_17_15";dur=1
+

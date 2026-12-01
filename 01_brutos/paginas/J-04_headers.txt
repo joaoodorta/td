@@ -1,0 +1,40 @@
+HTTP/2 301 
+content-language: en
+content-security-policy: object-src 'none'; frame-ancestors 'self' https://doj365.sharepoint.us; report-uri /report-csp-violation
+content-type: text/html; charset=utf-8
+etag: "1796092230"
+last-modified: Tue, 01 Dec 2026 02:30:30 GMT
+location: https://www.justice.gov/archives/opa/pr/us-and-uk-disrupt-lockbit-ransomware-variant
+referrer-policy: strict-origin-when-cross-origin
+server: nginx
+x-age: 0
+x-ah-environment: prod
+x-content-type-options: nosniff
+x-drupal-route-normalizer: 1
+x-frame-options: ALLOW-FROM https://doj365.sharepoint.us
+x-generator: Drupal 11 (https://www.drupal.org)
+x-request-id: v-2d8a916a-ed2f-11f1-9a35-239628453e25
+x-xss-protection: 0
+x-akamai-transformed: 0 - 0 -
+cache-control: public, max-age=259200
+expires: Fri, 04 Dec 2026 02:30:31 GMT
+date: Tue, 01 Dec 2026 02:30:31 GMT
+alt-svc: h3=":443"; ma=93600
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+akamai-grn: 0.6dc41002.1796092230.6a0af6ec
+set-cookie: _abck=4DEB3DEC493B7E748C37798CA661B76D~-1~YAAQbcQQAq2fptOhAQAAe31wLxHuWj3fLRQx0AQHh7GAfZ0FQT03IeQlncpqHShOD11XGRBdu1AKEcxg8VkNQeAoPF9LWH1yCOzAKu4mtM+CU8qOUzsVPDotcWmLBjCNW8s/ftNkCGOF9qxNPtvva6gA2q1pSPPjzKcAqOdLDXZgjwLPeXUAVNAkPo/uvdAtxJQUcqwhvX+Ndk80qVeA1RwioJjs80HGy3erUf5WoXd1Owr9tntMOpxaZW1jcPhqhZosUGn1rBnVI8MhjUOoNaV6DRFzK6CKzQm12ilD1Db/z73HDCOf6mx5hP6hikwjahp3AfFgKlJE60zZvxLi7VDbhfilcvbuQw8KWY3LIVK6j9wiUjhAcgy2R47HLimsVW5oClesfNVR3DooHzGjHNnJTlovv/a//I8xITX1KFoDeI364oVEVrK5EOXMNzNhPoAldhERbbCKFUwaKhU=~-1~-1~-1~-1~-1; Domain=.justice.gov; Path=/; Expires=Wed, 01 Dec 2027 02:30:31 GMT; Max-Age=31536000; SameSite=None; Secure
+set-cookie: bm_sz=2DD8576EF178FD38E7FC79E5F223C132~YAAQbcQQAq6fptOhAQAAe31wLwJ3SUb0nbX6N/daP4uH7KiSEES2cSbytKTRtTMpbWZH5X2oGhgV/mu3wnbpDn0NCdD8dZj+O0MgpVXyaPh/V6tRTN/ERmIHU1RibPKuaAPUWHtjpQoglBEenRSNOoLlIU9t4CVzK6kY+RqNMr3+jxcmuKqnYKbo3dNljhNxsuY2Jk6eEY0pYgeSiSqcP9ANPK/+7rwhdtOA0HKmJnHhMG/RumpvIk+Dv9yP3BxuWhfS66bGvW+cYiMsoCWBYMS/hD0Fi0PV38DysBv41TKge25uqmj1/4khJUxBAYc9ipDj9VUSXm4B3mzRQubJvjK31uNRVZusXbUj3VozrPp8xAjc3+007SHhO3c480Y=~4539958~3355447; Domain=.justice.gov; Path=/; Expires=Tue, 01 Dec 2026 06:30:30 GMT; Max-Age=14399; SameSite=None; Secure
+
+HTTP/2 200 
+server: AkamaiGHost
+mime-version: 1.0
+content-type: text/html
+content-length: 2419
+cache-control: no-cache, no-store, must-revalidate
+expires: 0
+date: Tue, 01 Dec 2026 02:30:32 GMT
+alt-svc: h3=":443"; ma=93600
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+akamai-grn: 0.6dc41002.1796092232.6a0af7c6
+set-cookie: ak_bmsc=A42A7A75FDFEED95AC3715C369D9D32D~000000000000000000000000000000~YAAQbcQQArafptOhAQAAxYJwLwJ0cycDH5U6+HlrWEThfh3otzWeCJMz9wHT/YBhukcypya6qcxH4H88xCf67p7cBOe7aeGD3EasOz+RqBp+RxggB9fLtuLnrZYJjmMY/TrPYw02f3NudGULBeKy2WkkPc+xs+WntMMmUn7ykxXGEjcB8vmKO00IJcIBgEQA9zSGx3wPQvk99mNtgOKaSc6NZ9rCIKkV69yjDAdNGB+JecEvfREZ0bqscxVakM9QtrNaQxRXv2BX9QX+M+60I+00yD/vEooeH1LS2F3VTFX995QSaeyGqO6zwiE9qIXsh3DKSswXBmEcoQvMrFhSUV//yuCUCF1is2dfAooQD4Yjt1TyYZPYu3xyHPRcUd92mojhNlmRx1VMqIUBBrekbytPqPNnRIW7IVotopUOKt0MIwEKbOhm9opJYhzOr+KMllPOsBOBLMlZFddV6h0=; Domain=.justice.gov; Path=/; Expires=Tue, 01 Dec 2026 04:30:32 GMT; Max-Age=7200; SameSite=None; Secure; HttpOnly
+
