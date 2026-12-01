@@ -35,7 +35,7 @@ add("PROCESSO", r"C:\Windows\System32\dllhost.exe", "criado com alta integridade
 add("COM_GUID", "3E5FC7F9-9A51-4367-9063-A120244FBEC7",
     "GUID da interface COM de elevacao; a fonte o escreve com 11 caracteres no ultimo grupo em um trecho e com 12 no exemplo",
     disc="a_avaliar", just="a avaliar com fonte independente")
-add("WMI", "select * from Win32_ShadowCopy", "consulta de copias de sombra", "T1485;T1490 (associacao feita no corpo do texto da fonte)")
+add("WMI", "select * from Win32_ShadowCopy", "consulta de copias de sombra", "T1485;T1490 (frase conjunta da fonte: logs, lixeira e shadow copies)")
 add("WMI", "Win32_ShadowCopy.ID", "obtem o ID da copia de sombra")
 add("WMI", "DeleteInstance", "exclui as copias de sombra")
 
@@ -66,13 +66,22 @@ add("COMANDO", "bootcfg /raw /fastdetect /id 1", "desfaz o Safe Mode (pre-Vista)
 add("NOTA_RESGATE", "<Ransomware ID>.README.txt", "nome do arquivo da nota, segundo a fonte", disc="medio", just=ESP)
 
 # Ferramentas e servicos citados (nao sao indicadores de bloqueio)
-for v in ["Stealbit", "rclone", "MEGA"]:
+add("FERRAMENTA_CITADA", "Stealbit", "ferramenta propria de exfiltracao, usada antes com LockBit 2.0, segundo a fonte",
+    disc="medio", just=ESP)
+for v in ["rclone", "MEGA"]:
     add("FERRAMENTA_CITADA", v, "exfiltracao antes da criptografia, segundo a fonte",
-        just="ferramenta/servico de uso legitimo; nao e indicador de bloqueio")
-for v in ["premiumize[.]com", "anonfiles[.]com", "sendspace[.]com"]:
-    add("SERVICO_CITADO", v, "compartilhamento de arquivos usado para exfiltracao (Tabela 1)",
-        just="servico de uso legitimo; nao e indicador de bloqueio")
-# >>> acrescente aqui as linhas de 'Group Policy Artifacts' e o restante da Tabela 1 <<<
+        just="a fonte diz que rclone e muitos servicos publicos de compartilhamento tem uso primariamente legitimo")
+for v in ["premiumize[.]com", "anonfiles[.]com", "sendspace[.]com", "fex[.]net", "transfer[.]sh", "send.exploit[.]in"]:
+    add("SERVICO_CITADO", v, "compartilhamento anonimo de arquivos usado para exfiltracao (Tabela 1)",
+        just="citado pela fonte; natureza (legitima ou nao) nao avaliada aqui; nao acessar")
+# Group Policy Artifacts (J-08)
+for v in ["NetworkShares.xml", "Services.xml"]:
+    add("ARQUIVO", v, "XML de Group Policy identificado apos infeccao, segundo a fonte",
+        just="parecem nomes padrao de preferencias de Group Policy; conferir na documentacao da Microsoft (proposta)")
+for sv in sorted(set(re.findall(r'serviceName="([^"]+)"', TXT))):
+    add("SERVICO_WINDOWS", sv, "parado e desabilitado via Services.xml em hosts AD, segundo a fonte",
+        just="nome de servico legitimo; a fonte lista a acao sobre o conjunto, nao o nome isolado (proposta)")
+
 
 df = pd.DataFrame(L)
 df.insert(0, "id_ioc", [f"I-{i + 1:04d}" for i in range(len(df))])
