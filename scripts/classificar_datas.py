@@ -9,7 +9,7 @@ P = {  # (id, objeto): (natureza, na_linha_do_tempo, observacao)
  ("E-0019","J-06"): ("evento_citado","sim","inicio de periodo estatistico, segundo CISA"),
  ("E-0020","J-06"): ("evento_citado","sim","atividade mais recente (AU), segundo CISA"),
  ("E-0021","J-04"): ("metadado_fonte","sim","publicacao DOJ"),
- ("E-0021","J-05"): ("a_conferir","",""),
+ ("E-0021","J-05"): ("evento_citado","sim","anuncio do Dept. de Estado em 20/02/2024, segundo o Tesouro"),
  ("E-0022","J-07"): ("referencia_citada","nao","data de acesso de referencia do MITRE"),
  ("E-0023","J-04"): ("metadado_fonte","sim","revisao da pagina DOJ (Updated)"),
  ("E-0024","J-06"): ("evento_citado","sim","primeira atividade nos EUA, segundo CISA"),

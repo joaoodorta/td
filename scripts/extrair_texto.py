@@ -12,6 +12,7 @@ FONTES = {  # AJUSTE conforme a validação do Passo 2
     "J-05": "01_brutos/paginas/J-05.html",
     "J-06": "01_brutos/paginas/J-06.html",
     "J-07": "01_brutos/paginas/J-07.html",
+    "J-08": "01_brutos/paginas/J-08.html",
 }
 MAN = Path("02_derivados/metadados/manifesto.csv")
 OUT = Path("03_extracao/texto"); OUT.mkdir(parents=True, exist_ok=True)

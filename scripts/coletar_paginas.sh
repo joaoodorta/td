@@ -22,6 +22,7 @@ ALVOS=(
 "J-05|US Treasury|https://home.treasury.gov/news/press-releases/jy2326"
 "J-06|CISA|https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a"
 "J-07|MITRE ATT&CK|https://attack.mitre.org/software/S1202/"
+"J-08|CISA|https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a"
 )
 
 for item in "${ALVOS[@]}"; do

@@ -1,0 +1,12 @@
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+content-language: en
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+content-security-policy-report-only: default-src *.cisa.gov; script-src *.cisa.gov 'unsafe-inline' 'unsafe-eval' www.googletagmanager.com cse.google.com cdn.jsdelivr.net www.google.com www.youtube.com dap.digitalgov.gov cdnjs.cloudflare.com siteimproveanalytics.com *.adtrafficquality.google gov1.siteintercept.qualtrics.com *.gov1.siteintercept.qualtrics.com clients1.google.com; style-src 'unsafe-inline' *.cisa.gov fonts.googleapis.com www.google.com cdnjs.cloudflare.com; img-src *.cisa.gov data: www.google.com clients1.google.com www.googletagmanager.com *.siteimproveanalytics.io *.adtrafficquality.google gov1.siteintercept.qualtrics.com; frame-src *.cisa.gov *.dhs.gov www.youtube.com *.adtrafficquality.google syndicatedsearch.goog; font-src *.cisa.gov fonts.gstatic.com; connect-src *.cisa.gov www.google-analytics.com www.googletagmanager.com *.adtrafficquality.google gov1.sr.qualtrics.com gov1.siteintercept.qualtrics.com www.google.com analytics.google.com stats.g.doubleclick.net syndicatedsearch.goog gov1.qualtrics.com; report-uri /report-csp-violation
+x-wcm-h: WCM-209-14
+cache-control: private, no-cache, must-revalidate
+expires: Tue, 01 Dec 2026 03:58:11 GMT
+date: Tue, 01 Dec 2026 03:58:11 GMT
+strict-transport-security: max-age=31536000 ; includeSubDomains
+
