@@ -1,0 +1,13 @@
+cat > 06_validacao/lacunas_diligencias.csv <<'EOF'
+id,pi,lacuna,diligencia_proposta,base_metodologica_ou_normativa,responsavel_sugerido
+L-01,PI-05,Equipamento corporativo e indicadores reais do caso nao disponiveis,Preservar imagem forense do equipamento com ficha de aquisicao e cadeia de custodia,ABNT NBR ISO/IEC 27037; CPP arts. 158-A a 158-F,Autoridade requisitante e perito
+L-02,PI-04,Imagem da mensagem de extorsao e URL do caso sem metadados nem hash,Obter os originais e preserva-los com hash SHA-256 e analise de metadados (ExifTool),ISO 27037; NIST SP 800-86,Perito
+L-03,PI-05,Autenticidade da nota (imitacao ou reuso de marca) nao verificavel com fontes abertas,Consulta formal as agencias estrangeiras (NCA, FBI) por canal de cooperacao policial ou juridica; confirmar o canal com a autoridade,Cooperacao internacional (autoridade central; confirmar com o orientador),Autoridade requisitante
+L-04,PI-05,Origem da comunicacao e infraestrutura do caso desconhecidas,Requisicao judicial de registros de conexao e de acesso a aplicacoes quando cabivel,Lei 12.965/2014 (Marco Civil da Internet),Autoridade com ordem judicial
+L-05,PI-03,Comparacao de amostras de codigo malicioso exige execucao ou analise de binarios,Analise por perito em ambiente isolado; fora do escopo do TD (o documento proibe baixar amostras e executar ransomware),Procedimento pericial,Perito
+L-06,PI-02,Fontes dos EUA (J-04, J-05, J-06, J-08) nao sao independentes entre si,Ampliar com fontes defensivas independentes e pecas processuais publicas; preservar cada uma com hash,Metodo do documento (secao 8),Pesquisador
+L-07,PI-03,Diferenca de versoes do ATT&CK (12, 13.1 e 20.1) limita a comparacao de IDs,Checar IDs divergentes contra os dados oficiais do ATT&CK (conjunto externo preservado e hasheado),Metodo,Pesquisador
+L-08,PI-04,Oficialidade do canal do video nao confirmada por vinculo no site da NCA,Registrar a pagina do site que liga ao canal ou ao video (ou reduzir a confianca da oficialidade),Metodo,Pesquisador
+L-09,PI-04,Imagens oficiais de J-03 e J-05 sem analise de proveniencia,Concluir os itens 3.4 e 3.5 (ExifTool e busca reversa) e registrar,Metodo,Pesquisador
+L-10,PI-05,Tratamento de dado pessoal de pessoa nominada pelas fontes no corpus final,Decidir com o orientador o que permanece no corpus sanitizado e no pacote STIX,LGPD (Lei 13.709/2018); secao 8 do documento,Pesquisador e orientador
+EOF
