@@ -1,0 +1,9 @@
+HTTP/2 200 
+date: Wed, 02 Dec 2026 20:21:43 GMT
+content-type: text/html; charset=utf-8
+expires: Wed, 02 Dec 2026 20:36:42 GMT
+x-azure-ref: 20261202T202142Z-17d58d776b4fs8v9hC1SAO9pxc0000001f5g00000000g1kw
+cache-control: public, max-age=600
+x-fd-int-roxy-purgeid: 64329983
+x-cache: TCP_MISS
+

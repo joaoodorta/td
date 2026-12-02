@@ -1,6 +1,6 @@
 # Relatório técnico-pericial: Operação “Cronos Brasil” (RASCUNHO)
 
-Gerado em 2026-12-02T20:19:52Z UTC; repositório no commit `50c17c6`. **Rascunho: todo conteúdo é proposta até revisão humana.**
+Gerado em 2026-12-02T20:23:13Z UTC; repositório no commit `50736de`. **Rascunho: todo conteúdo é proposta até revisão humana.**
 
 O caso brasileiro é **hipotético** e os indicadores do caso são **sintéticos**. Os objetos institucionais são reais e públicos.
 
@@ -18,7 +18,7 @@ Verificar se os objetos do caso convergem com informações públicas sobre o Lo
 ## 3. Material examinado
 | Objeto | Fonte | URL | Arquivos | Primeira coleta (UTC) |
 |---|---|---|---|---|
-| J-01 | NCA (YouTube) | https://www.youtube.com/watch?v=qxsQ73uFFZc | 12 | 2026-12-01T02:42:31Z |
+| J-01 | NCA (YouTube) | https://www.youtube.com/watch?v=qxsQ73uFFZc | 15 | 2026-12-01T02:42:31Z |
 | J-02 | NCA | https://www.nationalcrimeagency.gov.uk/news/nca-leads-international-investigation-targeting-worlds-most-harmful-ransomware-group | 7 | 2026-12-01T02:30:26Z |
 | J-03 | NCA | https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned | 14 | 2026-12-01T02:30:30Z |
 | J-04 | DOJ | https://www.justice.gov/archives/opa/pr/us-and-uk-disrupt-lockbit-ransomware-variant | 7 | 2026-12-01T02:30:35Z |
@@ -27,7 +27,7 @@ Verificar se os objetos do caso convergem com informações públicas sobre o Lo
 | J-07 | MITRE ATT&CK | https://attack.mitre.org/software/S1202/ | 5 | 2026-12-01T02:31:03Z |
 | J-08 | CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a | 6 | 2026-12-01T03:58:16Z |
 
-Integridade na geração: 69 arquivo(s) OK; 0 fora de OK. Fichas de aquisição em `07_produtos/fichas/`.
+Integridade na geração: 72 arquivo(s) OK; 0 fora de OK. Fichas de aquisição em `07_produtos/fichas/`.
 
 ## 4. Metodologia e ferramentas
 | Ferramenta | Versão |
@@ -114,7 +114,7 @@ Procedimentos: POP-01 e POP-02 (`07_produtos/`). Escala de confiança: Confirmad
 | L-05 | PI-03 | Comparacao de amostras de codigo malicioso exige execucao ou analise de binarios | Analise por perito em ambiente isolado; fora do escopo do TD (o documento proibe baixar amostras e executar ransomware) | Procedimento pericial | Perito |
 | L-06 | PI-02 | Fontes dos EUA (J-04, J-05, J-06, J-08) nao sao independentes entre si | Ampliar com fontes defensivas independentes e pecas processuais publicas; preservar cada uma com hash | Metodo do documento (secao 8) | Pesquisador |
 | L-07 | PI-03 | Diferenca de versoes do ATT&CK (12, 13.1 e 20.1) limita a comparacao de IDs | Checar IDs divergentes contra os dados oficiais do ATT&CK (conjunto externo preservado e hasheado) | Metodo | Pesquisador |
-| L-08 | PI-04 | Oficialidade do canal do video nao confirmada por vinculo no site da NCA | Registrar a pagina do site que liga ao canal ou ao video (ou reduzir a confianca da oficialidade) | Metodo | Pesquisador |
+| L-08 | PI-04 | Canal de J-01 vinculado ao site da NCA (pagina F-0070 incorpora video do mesmo canal); o video J-01 em si nao e incorporado no site | Nenhuma adicional para o canal. Opcional: localizar pagina da NCA que incorpore ou cite o video J-01 (qxsQ73uFFZc) | Metodo | Pesquisador |
 | L-09 | PI-04 | Imagens oficiais de J-03 e J-05 sem analise de proveniencia | Concluir os itens 3.4 e 3.5 (ExifTool e busca reversa) e registrar | Metodo | Pesquisador |
 | L-10 | PI-05 | Tratamento de dado pessoal de pessoa nominada pelas fontes no corpus final | Decidir com o orientador o que permanece no corpus sanitizado e no pacote STIX | LGPD (Lei 13.709/2018); secao 8 do documento | Pesquisador e orientador |
 

@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-03
 
-Gerada em 2026-12-02T20:19:52Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T20:23:12Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): Google Lens, Google Lens (resumo gerado por IA), NCA, derivado do projeto
 - URL(s): , https://lens.google.com, https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned, https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned

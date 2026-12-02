@@ -1,9 +1,9 @@
 # Ficha de aquisição e preservação: J-01
 
-Gerada em 2026-12-02T20:19:52Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T20:23:12Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
-- Fonte(s): NCA (YouTube), derivado do projeto
-- URL(s): , https://www.youtube.com/watch?v=qxsQ73uFFZc
+- Fonte(s): NCA, NCA (YouTube), derivado do projeto
+- URL(s): , https://www.nationalcrimeagency.gov.uk/the-nca-announces-the-disruption-of-lockbit-with-operation-cronos, https://www.youtube.com/watch?v=oLpROjfs_Tw, https://www.youtube.com/watch?v=qxsQ73uFFZc
 
 | Ficha | Data/hora UTC | Ferramenta | Versão | Parâmetros | Arquivo | SHA-256 | Bytes | Hash hoje | Obs. |
 |---|---|---|---|---|---|---|---|---|---|
@@ -19,5 +19,8 @@ Gerada em 2026-12-02T20:19:52Z (UTC) a partir de `02_derivados/metadados/manifes
 | F-0043 | 2026-12-01T02:42:31Z | yt-dlp | 2026.11.23 | -f bv*[height<=720]+ba/b[height<=720] --merge-output-format mp4 | 01_brutos/video/J-01.mp4 | dd26d13c4b9a554974bd82295a83cdf793544af5ee158fa8a208191317fb6cb2 | 8871552 | OK | registro posterior a coleta; data_utc = mtime do .info.json |
 | F-0044 | 2026-12-01T11:57:58Z | exiftool | 13.25 | -json | 02_derivados/metadados/J-01_exif.json | 39081172b128ee670f6f8d19184957c58140974d8fa38c87b243d3758a822e08 | 2317 | OK | metadados do arquivo baixado |
 | F-0063 | 2026-12-02T11:33:26Z | tesseract | 5.5.0 | padrao (sem opcoes) | 02_derivados/metadados/ocr_J-01.txt | f333b5dbb71e91db105bfd2b74373121c5bd136dd7d263a83cacd0ed97408e98 | 973 | OK | OCR dos 7 quadros; verificacao cruzada da transcricao manual; erros de OCR esperados; a leitura humana prevalece |
+| F-0070 | 2026-12-02T20:21:43Z | curl | 8.14.1 | -sSL -A <Firefox 128 UA> -H Accept-Language: en-GB -D | 01_brutos/paginas/J-01_vinculo_nca.html | 8d29650d1642408249fe316bb0a97ae0b6a587db1ce7ca7ccaa739f23ba7cb7b | 38718 | OK | pagina oficial da NCA que incorpora o video oLpROjfs_Tw (Op Cronos highlights reel) do mesmo canal de J-01 (UCwcS_SzqIT9Ze0KfcxiE5sA); curl sem user-agent de navegador recebe 403 |
+| F-0071 | 2026-12-02T20:21:43Z | curl | 8.14.1 | -D | 01_brutos/paginas/J-01_vinculo_nca_headers.txt | dcdc722a8c0872e3676328effa31c32764840f536ec686232155e82dd87530ea | 300 | OK | cabecalhos HTTP de J-01_vinculo_nca.html |
+| F-0072 | 2026-12-02T20:22:42Z | yt-dlp | 2026.11.23 | -J; removidos formats/urls/legendas/miniaturas (continham o IP do coletor) | 01_brutos/video/J-01_vinculo_oLpROjfs_Tw.info.json | 0b964c65cd2a933c17ed48985259421319560a6fb2c4fa3e2f5baac7f6ec75e1 | 2281 | OK | metadados do video incorporado na pagina da NCA (F-0070); mesmo channel_id de J-01; video nao baixado |
 
 Responsável pela coleta: ____________________   Revisor: ____________________   Data: ____________

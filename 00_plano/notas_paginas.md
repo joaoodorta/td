@@ -19,7 +19,7 @@
 - Canal "National Crime Agency"; título "The NCA announces the disruption of LockBit"; publicado em 2024-02-29; duração 90 s.
 - Visualizações 895 e curtidas 2, lidas em: <data_utc da ficha do info.json>.
 - Divergência D-01: 9 dias depois do comunicado (2024-02-20); causa não determinada.
-- Oficialidade do canal: PENDENTE (channel_is_verified e vínculo no site da NCA).
+- Oficialidade do canal: vinculada ao site da NCA. A página oficial "The NCA announces the disruption of LockBit with Operation Cronos" (F-0070) incorpora o vídeo oLpROjfs_Tw ("Op Cronos highlights reel", 2024-03-01), publicado no mesmo canal de J-01 (channel_id UCwcS_SzqIT9Ze0KfcxiE5sA, @NationalCrimeAgency; F-0072). O vídeo J-01 em si não aparece incorporado no site. channel_is_verified: não informado pelo yt-dlp.
 
 ## J-03_img01.jpg
 - Identidade segundo a legenda da NCA em J-03 ("Khoroshev (pictured)"); não verificada de forma independente; sem comparação facial.
