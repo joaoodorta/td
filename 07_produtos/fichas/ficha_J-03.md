@@ -1,10 +1,10 @@
 # Ficha de aquisição e preservação: J-03
 
-Gerada em 2026-12-02T17:44:49Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T17:50:21Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
-- Fonte(s): Google Lens (resumo gerado por IA), NCA, derivado do projeto
+- Fonte(s): Google Lens, Google Lens (resumo gerado por IA), NCA, derivado do projeto
 - URL(s): , https://lens.google.com, https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned, https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned
-https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned
+https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned, n/a (busca por envio da imagem J-03_img01.jpg)
 
 | Ficha | Data/hora UTC | Ferramenta | Versão | Parâmetros | Arquivo | SHA-256 | Bytes | Hash hoje | Obs. |
 |---|---|---|---|---|---|---|---|---|---|
@@ -19,5 +19,7 @@ https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanction
 | F-0053 | 2026-12-02T03:50:44Z | firefox | Mozilla Firefox 153.8.0esr | captura integral manual | 01_brutos/paginas/J-03_captura.png | 2fad1794264d18f6d4645f0650c75df6157b74be702cabd2c83179b79717bfee | 2613104 | OK | coleta manual; data_utc = mtime do arquivo (registro posterior) |
 | F-0054 | 2026-12-02T11:19:00Z | firefox | Mozilla Firefox 153.8.0esr | salvamento manual, pagina completa | 01_brutos/paginas/J-03_firefox.html | 57676061b71fa2b9cf109d6ac99d2ebe76ddbff0b2d349ebad66770c98d5dc76 | 62765 | OK | coleta manual; data_utc = mtime do arquivo (registro posterior) |
 | F-0055 | 2026-12-02T11:20:00Z | firefox | Mozilla Firefox 153.8.0esr | recursos da pagina salva (pasta compactada) | 01_brutos/paginas/J-03_firefox_files.tar.gz | 62629d1035efa43dae7d9ebfc1698b8791423f9a2f2cbf08bbb6f4cfe1cbce4f | 4500338 | OK | recursos da copia Firefox; hash do tar.gz |
+| F-0064 | 2026-12-02T17:39:16Z | firefox | Mozilla Firefox 153.8.0esr | captura integral manual da pagina de resultados | 02_derivados/metadados/busca_reversa_J-03_img01_lens.png | ff28e210baf64d5bde0a5def76b95e20c70f2bf764409e1cfc9bdf71d7913009 | 1906043 | OK | busca reversa de J-03_img01.jpg; data_utc = mtime do arquivo (registro posterior); visao geral de IA presente na pagina e ignorada; local do pesquisador exibido pelo Google tarjado (png) e substituido por [local removido] (html) antes do versionamento por ser dado pessoal; hash e tamanho sao do arquivo tarjado |
+| F-0065 | 2026-12-02T17:39:41Z | firefox | Mozilla Firefox 153.8.0esr | salvamento manual, pagina completa | 02_derivados/metadados/busca_reversa_J-03_img01_lens.html | cc024116c532ac95c575e7c3a811652524c9f5d719fc085ccd49eb9e76a36be4 | 1855435 | OK | busca reversa de J-03_img01.jpg; data_utc = mtime do arquivo (registro posterior); visao geral de IA presente na pagina e ignorada; local do pesquisador exibido pelo Google tarjado (png) e substituido por [local removido] (html) antes do versionamento por ser dado pessoal; hash e tamanho sao do arquivo tarjado |
 
 Responsável pela coleta: ____________________   Revisor: ____________________   Data: ____________

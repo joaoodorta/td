@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-08
 
-Gerada em 2026-12-02T17:44:49Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T17:50:21Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): CISA, derivado do projeto
 - URL(s): , https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a

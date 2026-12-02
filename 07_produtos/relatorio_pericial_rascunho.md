@@ -1,6 +1,6 @@
 # Relatório técnico-pericial: Operação “Cronos Brasil” (RASCUNHO)
 
-Gerado em 2026-12-02T17:44:49Z UTC; repositório no commit `6716c0a`. **Rascunho: todo conteúdo é proposta até revisão humana.**
+Gerado em 2026-12-02T17:50:21Z UTC; repositório no commit `8992900`. **Rascunho: todo conteúdo é proposta até revisão humana.**
 
 O caso brasileiro é **hipotético** e os indicadores do caso são **sintéticos**. Os objetos institucionais são reais e públicos.
 
@@ -20,14 +20,14 @@ Verificar se os objetos do caso convergem com informações públicas sobre o Lo
 |---|---|---|---|---|
 | J-01 | NCA (YouTube) | https://www.youtube.com/watch?v=qxsQ73uFFZc | 12 | 2026-12-01T02:42:31Z |
 | J-02 | NCA | https://www.nationalcrimeagency.gov.uk/news/nca-leads-international-investigation-targeting-worlds-most-harmful-ransomware-group | 7 | 2026-12-01T02:30:26Z |
-| J-03 | NCA | https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned | 11 | 2026-12-01T02:30:30Z |
+| J-03 | NCA | https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned | 13 | 2026-12-01T02:30:30Z |
 | J-04 | DOJ | https://www.justice.gov/archives/opa/pr/us-and-uk-disrupt-lockbit-ransomware-variant | 7 | 2026-12-01T02:30:35Z |
 | J-05 | US Treasury | https://home.treasury.gov/news/press-releases/jy2326 | 6 | 2026-12-01T02:30:55Z |
 | J-06 | CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a | 5 | 2026-12-01T02:30:59Z |
 | J-07 | MITRE ATT&CK | https://attack.mitre.org/software/S1202/ | 5 | 2026-12-01T02:31:03Z |
 | J-08 | CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a | 6 | 2026-12-01T03:58:16Z |
 
-Integridade na geração: 63 arquivo(s) OK; 0 fora de OK. Fichas de aquisição em `07_produtos/fichas/`.
+Integridade na geração: 65 arquivo(s) OK; 0 fora de OK. Fichas de aquisição em `07_produtos/fichas/`.
 
 ## 4. Metodologia e ferramentas
 | Ferramenta | Versão |
@@ -78,7 +78,7 @@ Procedimentos: POP-01 e POP-02 (`07_produtos/`). Escala de confiança: Confirmad
 | ID | Afirmação | Tipo | Nível | Independência | Limitações | Revisão |
 |---|---|---|---|---|---|---|
 | M-0003 | Video J-01 publicado em 2024-02-29 no canal 'National Crime Agency' (id qxsQ73uFFZc); a publicacao de J-02 e J-04 e de 2024-02-20 (divergencia D-01, causa nao determinada); canal verificado segundo o YouTube: nao informado | fato_observado | Confirmado |  | a data e metadado da plataforma; a oficialidade do canal ainda depende do vinculo com o site da NCA (ate la: Provavel) | proposta (revisar) |
-| M-0004 | Proveniencia das imagens oficiais: coletadas, analise a revisar | fato_observado | Inconclusivo |  | busca reversa e ExifTool: ausencia de metadados e achado; resultado de busca reversa nao prova autoria | proposta (revisar) |
+| M-0004 | Proveniencia das imagens oficiais: coletadas, analise a revisar | fato_observado | Confirmado |  | busca reversa e ExifTool: ausencia de metadados e achado; resultado de busca reversa nao prova autoria | proposta (revisar) |
 | M-0008 | D-01: data de publicacao: J-02 e J-04 (NCA e DOJ) = 2024-02-20 x J-01 (YouTube) = 2024-02-29 | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: registrar sem concluir a causa | proposta (revisar) |
 
 ### PI-05
@@ -99,7 +99,6 @@ Procedimentos: POP-01 e POP-02 (`07_produtos/`). Escala de confiança: Confirmad
 ## 7. Limitações e pendências
 - Pendente: entidades.csv curado existe
 - Pendente: ao menos 1 relacao declarada real
-- Pendente: busca reversa registrada e valida (3.5)
 - Indicadores do caso sintéticos; técnicas genéricas são comuns a quase todo ransomware.
 - Versões do ATT&CK diferentes entre as fontes (12, 13.1 e 20.1) e escopos diferentes.
 - J-04, J-05, J-06 e J-08 vêm do governo dos EUA e não são independentes entre si.
