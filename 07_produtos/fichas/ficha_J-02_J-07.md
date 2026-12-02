@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-02..J-07
 
-Gerada em 2026-12-02T20:39:50Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T21:36:46Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): derivado do projeto
 - URL(s): 

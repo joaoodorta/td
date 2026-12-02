@@ -235,8 +235,6 @@ O grafo (`05_grafo/`) distingue quatro classes de aresta, e o recorte da Figura 
 
 ## 9. Conclusão
 
-> *Versão redigida pelo assistente, para correção do pesquisador.*
-
 ### 9.1 Resposta à autoridade
 
 Com base exclusivamente nos elementos preservados, **não é possível afirmar nem excluir** que o caso converge com o LockBit real (H1), que é imitação ou reutilização de marca (H2) ou que é falsa atribuição (H3). As três hipóteses permanecem **Inconclusivo**. Esse resultado não decorre de falta de esforço de coleta: decorre de que os elementos do caso disponíveis em fontes abertas não têm poder discriminante suficiente para separar as hipóteses.
