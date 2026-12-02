@@ -1,6 +1,6 @@
 # Relatório técnico-pericial: Operação “Cronos Brasil” (RASCUNHO)
 
-Gerado em 2026-12-02T17:50:21Z UTC; repositório no commit `8992900`. **Rascunho: todo conteúdo é proposta até revisão humana.**
+Gerado em 2026-12-02T19:18:09Z UTC; repositório no commit `bab66ff`. **Rascunho: todo conteúdo é proposta até revisão humana.**
 
 O caso brasileiro é **hipotético** e os indicadores do caso são **sintéticos**. Os objetos institucionais são reais e públicos.
 
@@ -68,23 +68,25 @@ Procedimentos: POP-01 e POP-02 (`07_produtos/`). Escala de confiança: Confirmad
 |---|---|---|---|---|---|---|
 | M-0005 | No nivel de tecnica-mae, J-06 e J-07 listam 16 IDs em comum; 19 so em J-06; 15 so em J-07 | fato_observado | Confirmado | J-06 e J-07 sao fontes distintas (CISA e MITRE) | versoes do ATT&CK diferentes (13.1 e 20.1) e escopos diferentes (afiliados x software); mede convergencia de IDs, nao de comportamento | proposta (revisar) |
 | M-0006 | Dos 5 indicadores do caso, 3 coincidem com valores das fontes publicas (Possivel) e 2 nao constam nelas (Inconclusivo) | correlacao | Possivel |  | indicadores do caso sao SINTETICOS; tecnicas genericas (ex.: criptografia para impacto) sao comuns a quase todo ransomware; a coincidencia nao prova autoria | proposta (revisar) |
-| M-0009 | D-02: versao do ATT&CK: J-06 = 13.1 x J-07 = 20.1 | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: limita a comparacao de IDs entre fontes | proposta (revisar) |
-| M-0010 | D-03: versao do ATT&CK: J-08 = 12 x J-07 = 20.1 | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: idem | proposta (revisar) |
-| M-0011 | D-04: ID de tecnica no mesmo advisory: J-08 texto = T1078 e T1567 x J-08 link = t1078/002 e t1567/002 | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: usar o ID do texto e registrar a divergencia | proposta (revisar) |
-| M-0012 | D-05: GUID da interface COM: J-08 trecho 1 = ultimo grupo com 11 caracteres x J-08 exemplo = ultimo grupo com 12 caracteres | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: divergencia interna da fonte; registrar as duas formas | proposta (revisar) |
-| M-0013 | D-06: atualizacao da pagina: J-04 = publicado em 2024-02-20 x J-04 (Updated) = 2025-02-06 | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: usar a publicacao na cronologia e registrar a atualizacao | proposta (revisar) |
+| M-0011 | D-02: versao do ATT&CK: J-06 = 13.1 x J-07 = 20.1 | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: limita a comparacao de IDs entre fontes | proposta (revisar) |
+| M-0012 | D-03: versao do ATT&CK: J-08 = 12 x J-07 = 20.1 | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: idem | proposta (revisar) |
+| M-0013 | D-04: ID de tecnica no mesmo advisory: J-08 texto = T1078 e T1567 x J-08 link = t1078/002 e t1567/002 | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: usar o ID do texto e registrar a divergencia | proposta (revisar) |
+| M-0014 | D-05: GUID da interface COM: J-08 trecho 1 = ultimo grupo com 11 caracteres x J-08 exemplo = ultimo grupo com 12 caracteres | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: divergencia interna da fonte; registrar as duas formas | proposta (revisar) |
+| M-0015 | D-06: atualizacao da pagina: J-04 = publicado em 2024-02-20 x J-04 (Updated) = 2025-02-06 | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: usar a publicacao na cronologia e registrar a atualizacao | proposta (revisar) |
 
 ### PI-04
 | ID | Afirmação | Tipo | Nível | Independência | Limitações | Revisão |
 |---|---|---|---|---|---|---|
 | M-0003 | Video J-01 publicado em 2024-02-29 no canal 'National Crime Agency' (id qxsQ73uFFZc); a publicacao de J-02 e J-04 e de 2024-02-20 (divergencia D-01, causa nao determinada); canal verificado segundo o YouTube: nao informado | fato_observado | Confirmado |  | a data e metadado da plataforma; a oficialidade do canal ainda depende do vinculo com o site da NCA (ate la: Provavel) | proposta (revisar) |
 | M-0004 | Proveniencia das imagens oficiais: coletadas, analise a revisar | fato_observado | Confirmado |  | busca reversa e ExifTool: ausencia de metadados e achado; resultado de busca reversa nao prova autoria | proposta (revisar) |
-| M-0008 | D-01: data de publicacao: J-02 e J-04 (NCA e DOJ) = 2024-02-20 x J-01 (YouTube) = 2024-02-29 | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: registrar sem concluir a causa | proposta (revisar) |
+| M-0010 | D-01: data de publicacao: J-02 e J-04 (NCA e DOJ) = 2024-02-20 x J-01 (YouTube) = 2024-02-29 | fato_observado | Confirmado |  | a divergencia e observada; a causa e inconclusiva. Tratamento: registrar sem concluir a causa | proposta (revisar) |
 
 ### PI-05
 | ID | Afirmação | Tipo | Nível | Independência | Limitações | Revisão |
 |---|---|---|---|---|---|---|
 | M-0007 | H1 (converge com o LockBit real), H2 (imitacao/reuso de marca) e H3 (falsa atribuicao) permanecem sem evidencia independente suficiente para sustentar ou excluir qualquer uma | hipotese | Inconclusivo |  | nao atribuir por logotipo, nota de resgate, extensao de arquivo ou pseudonimo (secao 4 do documento) | proposta (revisar) |
+| M-0008 | segundo a NCA (Reino Unido), no anuncio de sancoes: 'Dmitry Yuryevich Khoroshev' operaria_persona 'LockBitSupp' (modalidade: afirmacao) | informacao_externa | Confirmado | uma fonte por linha; nao fundir fontes | a fonte afirma; nao e conclusao propria; acusacao e sancao nao sao prova de culpa. Trecho: Khoroshev, AKA LockBitSupp, who thrived on anonymity | proposta (revisar) |
+| M-0009 | segundo o Tesouro dos EUA (OFAC), na designacao de sancoes: 'Dmitry Yuryevich Khoroshev' operaria_persona 'LockBitSupp' (modalidade: designacao) | informacao_externa | Confirmado | uma fonte por linha; nao fundir fontes | a fonte afirma; nao e conclusao propria; acusacao e sancao nao sao prova de culpa. Trecho: Dmitry Yuryevich Khoroshev ( Khoroshev ), a Russian national and a leader of LockBit, is the primary operator of the well-known and public-facing LockBit-related cybercrime moniker, “LockBitSupp.” | proposta (revisar) |
 
 ## 6. Divergências observadas
 | ID | Tema | Fonte A | Valor A | Fonte B | Valor B | Tratamento |
@@ -98,7 +100,6 @@ Procedimentos: POP-01 e POP-02 (`07_produtos/`). Escala de confiança: Confirmad
 
 ## 7. Limitações e pendências
 - Pendente: entidades.csv curado existe
-- Pendente: ao menos 1 relacao declarada real
 - Indicadores do caso sintéticos; técnicas genéricas são comuns a quase todo ransomware.
 - Versões do ATT&CK diferentes entre as fontes (12, 13.1 e 20.1) e escopos diferentes.
 - J-04, J-05, J-06 e J-08 vêm do governo dos EUA e não são independentes entre si.

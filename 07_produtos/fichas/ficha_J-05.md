@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-05
 
-Gerada em 2026-12-02T17:50:21Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T19:18:09Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): US Treasury
 - URL(s): https://home.treasury.gov/news/press-releases/jy2326

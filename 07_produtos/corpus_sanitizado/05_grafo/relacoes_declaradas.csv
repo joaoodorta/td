@@ -1,2 +1,3 @@
 origem,destino,relacao,classe,objeto,modalidade,atribuicao,nivel_confianca,justificativa
-EXEMPLO-APAGAR,EXEMPLO-APAGAR,exemplo,fonte_primaria,J-03,afirmacao,segundo a NCA,Confirmado,a fonte afirma isto; nao e conclusao propria
+E-0073,E-0007,operaria_persona,fonte_primaria,J-03,afirmacao,"segundo a NCA (Reino Unido), no anuncio de sancoes",Confirmado,confirmado apenas que a fonte afirma; nao e verificacao independente da identidade; sem comparacao facial
+E-0073,E-0007,operaria_persona,fonte_primaria,J-05,designacao,"segundo o Tesouro dos EUA (OFAC), na designacao de sancoes",Confirmado,confirmado apenas que a fonte afirma; nao e verificacao independente; J-03 e J-05 resultam da mesma operacao coordenada (Cronos) e nao sao independentes entre si
