@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-02
 
-Gerada em 2026-12-02T19:18:09Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T19:20:13Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): NCA
 - URL(s): https://www.nationalcrimeagency.gov.uk/news/nca-leads-international-investigation-targeting-worlds-most-harmful-ransomware-group
