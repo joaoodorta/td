@@ -1,9 +1,9 @@
 # Ficha de aquisição e preservação: J-01
 
-Gerada em 2026-12-02T03:13:06Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T17:44:49Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
-- Fonte(s): NCA (YouTube)
-- URL(s): https://www.youtube.com/watch?v=qxsQ73uFFZc
+- Fonte(s): NCA (YouTube), derivado do projeto
+- URL(s): , https://www.youtube.com/watch?v=qxsQ73uFFZc
 
 | Ficha | Data/hora UTC | Ferramenta | Versão | Parâmetros | Arquivo | SHA-256 | Bytes | Hash hoje | Obs. |
 |---|---|---|---|---|---|---|---|---|---|
@@ -18,5 +18,6 @@ Gerada em 2026-12-02T03:13:06Z (UTC) a partir de `02_derivados/metadados/manifes
 | F-0042 | 2026-12-01T02:42:31Z | yt-dlp | 2026.11.23 | --skip-download --write-info-json | 01_brutos/video/J-01.info.json | a11bdd120c9dbf32fb945c4e79f49871f2d716ba8807aade936577b7f1c5dfee | 514336 | OK | registro posterior a coleta; data_utc = mtime do arquivo; metricas volateis nesta data; IP do coletor (22 ocorrencias nas URLs de formatos) substituido por IP-REMOVIDO antes da publicacao por ser dado pessoal; hash e tamanho sao do arquivo editado |
 | F-0043 | 2026-12-01T02:42:31Z | yt-dlp | 2026.11.23 | -f bv*[height<=720]+ba/b[height<=720] --merge-output-format mp4 | 01_brutos/video/J-01.mp4 | dd26d13c4b9a554974bd82295a83cdf793544af5ee158fa8a208191317fb6cb2 | 8871552 | OK | registro posterior a coleta; data_utc = mtime do .info.json |
 | F-0044 | 2026-12-01T11:57:58Z | exiftool | 13.25 | -json | 02_derivados/metadados/J-01_exif.json | 39081172b128ee670f6f8d19184957c58140974d8fa38c87b243d3758a822e08 | 2317 | OK | metadados do arquivo baixado |
+| F-0063 | 2026-12-02T11:33:26Z | tesseract | 5.5.0 | padrao (sem opcoes) | 02_derivados/metadados/ocr_J-01.txt | f333b5dbb71e91db105bfd2b74373121c5bd136dd7d263a83cacd0ed97408e98 | 973 | OK | OCR dos 7 quadros; verificacao cruzada da transcricao manual; erros de OCR esperados; a leitura humana prevalece |
 
 Responsável pela coleta: ____________________   Revisor: ____________________   Data: ____________

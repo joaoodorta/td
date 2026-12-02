@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-03
 
-Gerada em 2026-12-02T03:13:06Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T17:44:49Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): Google Lens (resumo gerado por IA), NCA, derivado do projeto
 - URL(s): , https://lens.google.com, https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned, https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned
@@ -16,5 +16,8 @@ https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanction
 | F-0047 | 2026-12-01T12:28:07Z | exiftool | 13.25 | -json | 02_derivados/metadados/J-03_img01_exif.json | 9414d3f186448676384ebd45ae49bab5ff9b0f68348775cfb533f734681b79bf | 773 | OK |  |
 | F-0048 | 2026-12-01T12:33:55Z | Google Lens (IA) | nao informada | upload de J-03_img01.jpg | 02_derivados/metadados/busca_reversa.md | 9e995c37edeea5c192ab9f34057ba0d121a95beb6d0174da9d6b0cbf53b31ae5 | 939 | OK | texto gerado por IA a partir da imagem; interpretacao, nao resultado de busca; NAO usar como evidencia de identidade; data_utc = mtime do arquivo |
 | F-0049 | 2026-12-02T02:16:03Z | exiftool | 13.25 | exiftool J-03_img01.jpg (saida em texto) | 02_derivados/metadados/exiftoolIMG.txt | 8375e892573be42e2d3c02fb8e550f2ca9127e83e4f08536f567832596e4c8a5 | 1012 | OK | metadados de 01_brutos/imagens/J-03_img01.jpg; nome fora do padrao ({objeto}_{img}_exif); data_utc = mtime do arquivo |
+| F-0053 | 2026-12-02T03:50:44Z | firefox | Mozilla Firefox 153.8.0esr | captura integral manual | 01_brutos/paginas/J-03_captura.png | 2fad1794264d18f6d4645f0650c75df6157b74be702cabd2c83179b79717bfee | 2613104 | OK | coleta manual; data_utc = mtime do arquivo (registro posterior) |
+| F-0054 | 2026-12-02T11:19:00Z | firefox | Mozilla Firefox 153.8.0esr | salvamento manual, pagina completa | 01_brutos/paginas/J-03_firefox.html | 57676061b71fa2b9cf109d6ac99d2ebe76ddbff0b2d349ebad66770c98d5dc76 | 62765 | OK | coleta manual; data_utc = mtime do arquivo (registro posterior) |
+| F-0055 | 2026-12-02T11:20:00Z | firefox | Mozilla Firefox 153.8.0esr | recursos da pagina salva (pasta compactada) | 01_brutos/paginas/J-03_firefox_files.tar.gz | 62629d1035efa43dae7d9ebfc1698b8791423f9a2f2cbf08bbb6f4cfe1cbce4f | 4500338 | OK | recursos da copia Firefox; hash do tar.gz |
 
 Responsável pela coleta: ____________________   Revisor: ____________________   Data: ____________

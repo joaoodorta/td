@@ -13,6 +13,12 @@ if list(df.columns) != need:
     sys.exit(f"colunas inesperadas: {list(df.columns)}")
 man = set(pd.read_csv("02_derivados/metadados/manifesto.csv", dtype=str).arquivo)
 PROIBIDO = re.compile(r"parece (ser|corresponder)|semelhan|similar|looks like|resembles|mesma pessoa", re.I)
+# texto de modelo nao preenchido: "(ou: ...)", <...>, [...], PREENCHER/TODO/XXX,
+# ou 3+ palavras seguidas em MAIUSCULAS (como no modelo "DOMINIOS DAS CORRESPONDENCIAS VISUAIS")
+MODELO = re.compile(r"\(ou:|<[^>]*>|\[[^\]]*\]|\b(preencher|todo|xxx+)\b", re.I)
+CAIXA_ALTA = re.compile(r"\b[A-ZÀ-Ý]{3,}(\s+[A-ZÀ-Ý]{2,}){2,}\b")
+def e_modelo(v):
+    return bool(MODELO.search(v) or CAIXA_ALTA.search(v))
 erros = []
 for i, r in df.iterrows():
     n = f"linha {i + 2}"
@@ -22,6 +28,8 @@ for i, r in df.iterrows():
         erros.append(f"{n}: data_utc vazia ou fora do formato UTC")
     if not r.resultados_relevantes.strip() or re.search(r"\.(md|png|jpg|txt|csv)$", r.resultados_relevantes.strip()):
         erros.append(f"{n}: resultados_relevantes deve descrever o que foi observado, nao apontar para um arquivo")
+    elif e_modelo(r.resultados_relevantes):
+        erros.append(f"{n}: resultados_relevantes ainda tem texto de modelo; descreva o que foi observado")
     if not r.primeira_data_indexada.strip():
         erros.append(f"{n}: primeira_data_indexada vazia (use nao_informada)")
     if not any(c in man for c in (f"01_brutos/imagens/{r.imagem}", f"02_derivados/quadros/{r.imagem}")):

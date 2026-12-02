@@ -1,6 +1,6 @@
 # Relatório técnico-pericial: Operação “Cronos Brasil” (RASCUNHO)
 
-Gerado em 2026-12-02T03:13:07Z UTC; repositório no commit `668fafc`. **Rascunho: todo conteúdo é proposta até revisão humana.**
+Gerado em 2026-12-02T17:44:49Z UTC; repositório no commit `6716c0a`. **Rascunho: todo conteúdo é proposta até revisão humana.**
 
 O caso brasileiro é **hipotético** e os indicadores do caso são **sintéticos**. Os objetos institucionais são reais e públicos.
 
@@ -18,16 +18,16 @@ Verificar se os objetos do caso convergem com informações públicas sobre o Lo
 ## 3. Material examinado
 | Objeto | Fonte | URL | Arquivos | Primeira coleta (UTC) |
 |---|---|---|---|---|
-| J-01 | NCA (YouTube) | https://www.youtube.com/watch?v=qxsQ73uFFZc | 11 | 2026-12-01T02:42:31Z |
-| J-02 | NCA | https://www.nationalcrimeagency.gov.uk/news/nca-leads-international-investigation-targeting-worlds-most-harmful-ransomware-group | 4 | 2026-12-01T02:30:26Z |
-| J-03 | NCA | https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned | 8 | 2026-12-01T02:30:30Z |
-| J-04 | DOJ | https://www.justice.gov/archives/opa/pr/us-and-uk-disrupt-lockbit-ransomware-variant | 4 | 2026-12-01T02:30:35Z |
-| J-05 | US Treasury | https://home.treasury.gov/news/press-releases/jy2326 | 5 | 2026-12-01T02:30:55Z |
-| J-06 | CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a | 4 | 2026-12-01T02:30:59Z |
-| J-07 | MITRE ATT&CK | https://attack.mitre.org/software/S1202/ | 4 | 2026-12-01T02:31:03Z |
-| J-08 | CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a | 5 | 2026-12-01T03:58:16Z |
+| J-01 | NCA (YouTube) | https://www.youtube.com/watch?v=qxsQ73uFFZc | 12 | 2026-12-01T02:42:31Z |
+| J-02 | NCA | https://www.nationalcrimeagency.gov.uk/news/nca-leads-international-investigation-targeting-worlds-most-harmful-ransomware-group | 7 | 2026-12-01T02:30:26Z |
+| J-03 | NCA | https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned | 11 | 2026-12-01T02:30:30Z |
+| J-04 | DOJ | https://www.justice.gov/archives/opa/pr/us-and-uk-disrupt-lockbit-ransomware-variant | 7 | 2026-12-01T02:30:35Z |
+| J-05 | US Treasury | https://home.treasury.gov/news/press-releases/jy2326 | 6 | 2026-12-01T02:30:55Z |
+| J-06 | CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a | 5 | 2026-12-01T02:30:59Z |
+| J-07 | MITRE ATT&CK | https://attack.mitre.org/software/S1202/ | 5 | 2026-12-01T02:31:03Z |
+| J-08 | CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a | 6 | 2026-12-01T03:58:16Z |
 
-Integridade na geração: 49 arquivo(s) OK; 0 fora de OK. Fichas de aquisição em `07_produtos/fichas/`.
+Integridade na geração: 63 arquivo(s) OK; 0 fora de OK. Fichas de aquisição em `07_produtos/fichas/`.
 
 ## 4. Metodologia e ferramentas
 | Ferramenta | Versão |
@@ -41,10 +41,12 @@ Integridade na geração: 49 arquivo(s) OK; 0 fora de OK. Fichas de aquisição 
 | exiftool | 13.25 |
 | ffmpeg | 7.1.5-0+deb13u1 |
 | ffprobe | 7.1.5-0+deb13u1 |
+| firefox | Mozilla Firefox 153.8.0esr |
 | mitre_comparar.py | python 3.13.5; pandas 3.1.2 |
 | montar_ioc_j08.py | python 3.13.5; pandas 3.1.2 |
 | pdfimages | 25.03.0 |
 | pdftotext | 25.03.0 |
+| tesseract | 5.5.0 |
 | yt-dlp | 2026.11.23 |
 
 Procedimentos: POP-01 e POP-02 (`07_produtos/`). Escala de confiança: Confirmado, Provável, Possível, Inconclusivo e Refutado.
@@ -98,8 +100,6 @@ Procedimentos: POP-01 e POP-02 (`07_produtos/`). Escala de confiança: Confirmad
 - Pendente: entidades.csv curado existe
 - Pendente: ao menos 1 relacao declarada real
 - Pendente: busca reversa registrada e valida (3.5)
-- Pendente: segunda copia pelo Firefox de J-02, J-03 e J-04
-- Pendente: capturas PNG das paginas (6 ou mais)
 - Indicadores do caso sintéticos; técnicas genéricas são comuns a quase todo ransomware.
 - Versões do ATT&CK diferentes entre as fontes (12, 13.1 e 20.1) e escopos diferentes.
 - J-04, J-05, J-06 e J-08 vêm do governo dos EUA e não são independentes entre si.

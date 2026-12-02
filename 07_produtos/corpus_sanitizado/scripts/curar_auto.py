@@ -38,9 +38,16 @@ marca(ci, nota_auto="dominio citado na fonte (institucional); NAO e indicador de
 p = df.tipo == "PESSOA"
 canon = "[PESSOA-01]"
 df.loc[p, "valor_normalizado"] = canon
-cid = df.loc[p & (df.valor == canon), "id_entidade"].iloc[0]
-marca(p & (df.valor != canon), revisado="mesclado_auto",
+ic = df.index[p & (df.valor == canon)][0]
+cid = df.at[ic, "id_entidade"]
+# a linha canonica herda as fontes de todas as variantes (antes so ficavam as dela)
+for col in ("objeto_origem", "fonte", "hash_origem"):
+    df.at[ic, col] = ";".join(sorted({x for v in df.loc[p, col] for x in v.split(";") if x}))
+var = p & (df.valor != canon)
+marca(var, revisado="mesclado_auto",
       nota_auto=f"variante de nome de {cid}; contagens sobrepostas")
+df.at[ic, "nota_auto"] = ("recebe as fontes das variantes " + ", ".join(df.loc[var, "id_entidade"])
+                          + "; n_ocorrencias e da grafia completa")
 
 # 4) Datas: ISO e papel a classificar
 dt = df.tipo == "DATA"
