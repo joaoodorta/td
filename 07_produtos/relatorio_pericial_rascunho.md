@@ -1,6 +1,6 @@
 # Relatório técnico-pericial: Operação “Cronos Brasil” (RASCUNHO)
 
-Gerado em 2026-12-02T20:23:13Z UTC; repositório no commit `50736de`. **Rascunho: todo conteúdo é proposta até revisão humana.**
+Gerado em 2026-12-02T20:32:59Z UTC; repositório no commit `cae1a41`. **Rascunho: todo conteúdo é proposta até revisão humana.**
 
 O caso brasileiro é **hipotético** e os indicadores do caso são **sintéticos**. Os objetos institucionais são reais e públicos.
 
@@ -27,7 +27,7 @@ Verificar se os objetos do caso convergem com informações públicas sobre o Lo
 | J-07 | MITRE ATT&CK | https://attack.mitre.org/software/S1202/ | 5 | 2026-12-01T02:31:03Z |
 | J-08 | CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a | 6 | 2026-12-01T03:58:16Z |
 
-Integridade na geração: 72 arquivo(s) OK; 0 fora de OK. Fichas de aquisição em `07_produtos/fichas/`.
+Integridade na geração: 78 arquivo(s) OK; 0 fora de OK. Fichas de aquisição em `07_produtos/fichas/`.
 
 ## 4. Metodologia e ferramentas
 | Ferramenta | Versão |
@@ -113,9 +113,9 @@ Procedimentos: POP-01 e POP-02 (`07_produtos/`). Escala de confiança: Confirmad
 | L-04 | PI-05 | Origem da comunicacao e infraestrutura do caso desconhecidas | Requisicao judicial de registros de conexao e de acesso a aplicacoes quando cabivel | Lei 12.965/2014 (Marco Civil da Internet) | Autoridade com ordem judicial |
 | L-05 | PI-03 | Comparacao de amostras de codigo malicioso exige execucao ou analise de binarios | Analise por perito em ambiente isolado; fora do escopo do TD (o documento proibe baixar amostras e executar ransomware) | Procedimento pericial | Perito |
 | L-06 | PI-02 | Fontes dos EUA (J-04, J-05, J-06, J-08) nao sao independentes entre si | Ampliar com fontes defensivas independentes e pecas processuais publicas; preservar cada uma com hash | Metodo do documento (secao 8) | Pesquisador |
-| L-07 | PI-03 | Diferenca de versoes do ATT&CK (12, 13.1 e 20.1) limita a comparacao de IDs | Checar IDs divergentes contra os dados oficiais do ATT&CK (conjunto externo preservado e hasheado) | Metodo | Pesquisador |
+| L-07 | PI-03 | IDs conferidos contra os dados oficiais do ATT&CK v12.1, v13.1 e v20.1 (F-0073 a F-0078): 57 de 62 sem divergencia; T1562, T1562.001 e T1070.001 revogadas na v20.1 (-> T1685, T1685.005); T1219 renomeada; tecnicas do caso (T1486, T1490, T1489) estaveis | Nenhuma adicional. Comparacoes entre fontes devem usar 04_enriquecimento/tecnicas_versoes_attack.csv (J-06 x J-07: 12 em comum apos mapear revogacoes, nao 11) | Metodo | Pesquisador |
 | L-08 | PI-04 | Canal de J-01 vinculado ao site da NCA (pagina F-0070 incorpora video do mesmo canal); o video J-01 em si nao e incorporado no site | Nenhuma adicional para o canal. Opcional: localizar pagina da NCA que incorpore ou cite o video J-01 (qxsQ73uFFZc) | Metodo | Pesquisador |
-| L-09 | PI-04 | Imagens oficiais de J-03 e J-05 sem analise de proveniencia | Concluir os itens 3.4 e 3.5 (ExifTool e busca reversa) e registrar | Metodo | Pesquisador |
+| L-09 | PI-04 | Proveniencia das imagens oficiais parcial: ExifTool de J-03 e J-05 sem metadados de autoria; busca reversa feita so para J-03 (15 dominios sobre o caso); J-05 servida com last-modified 2026-08-19, posterior a publicacao | Limitacao declarada: busca reversa de J-05 nao realizada por decisao do pesquisador; ausencia de metadados nao prova adulteracao nem autenticidade | Metodo | Pesquisador |
 | L-10 | PI-05 | Tratamento de dado pessoal de pessoa nominada pelas fontes no corpus final | Decidir com o orientador o que permanece no corpus sanitizado e no pacote STIX | LGPD (Lei 13.709/2018); secao 8 do documento | Pesquisador e orientador |
 
 ## 9. Conclusão (modelo)

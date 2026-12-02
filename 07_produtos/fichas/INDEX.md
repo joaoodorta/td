@@ -1,9 +1,10 @@
 # Índice das fichas de aquisição
 
-Gerado em 2026-12-02T20:23:12Z UTC.
+Gerado em 2026-12-02T20:32:58Z UTC.
 
 | Objeto | Arquivos | Fora de OK | Registro posterior à coleta |
 |---|---|---|---|
+| ATTACK | 6 | 0 | 0 |
 | J-01 | 15 | 0 | 2 |
 | J-02 | 7 | 0 | 2 |
 | J-02..J-07 | 1 | 0 | 0 |

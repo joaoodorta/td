@@ -1,0 +1,63 @@
+tecnica,citada_em,status_12.1,nome_12.1,status_13.1,nome_13.1,status_20.1,nome_20.1,alertas,nivel_confianca,justificativa
+T1003,J-06,ativa,OS Credential Dumping,ativa,OS Credential Dumping,ativa,OS Credential Dumping,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1003.001,J-06;J-08,ativa,LSASS Memory,ativa,LSASS Memory,ativa,LSASS Memory,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1021.001,J-06;J-08,ativa,Remote Desktop Protocol,ativa,Remote Desktop Protocol,ativa,Remote Desktop Protocol,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1021.002,J-06;J-07,ativa,SMB/Windows Admin Shares,ativa,SMB/Windows Admin Shares,ativa,SMB/Windows Admin Shares,J-06: nome oficial nao encontrado no trecho,Provavel,"divergencia entre versoes; comparar por nome/descricao, nao so pelo ID"
+T1027,J-06;J-08,ativa,Obfuscated Files or Information,ativa,Obfuscated Files or Information,ativa,Obfuscated Files or Information,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1027.002,J-06;J-07,ativa,Software Packing,ativa,Software Packing,ativa,Software Packing,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1046,J-06;J-08,ativa,Network Service Discovery,ativa,Network Service Discovery,ativa,Network Service Discovery,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1048,J-06;J-08,ativa,Exfiltration Over Alternative Protocol,ativa,Exfiltration Over Alternative Protocol,ativa,Exfiltration Over Alternative Protocol,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1057,J-07,ativa,Process Discovery,ativa,Process Discovery,ativa,Process Discovery,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1059.001,J-07,ativa,PowerShell,ativa,PowerShell,ativa,PowerShell,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1059.003,J-06,ativa,Windows Command Shell,ativa,Windows Command Shell,ativa,Windows Command Shell,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1070.001,J-06,ativa,Clear Windows Event Logs,ativa,Clear Windows Event Logs,revogada -> T1685.005,Clear Windows Event Logs,na v20.1: revogada -> T1685.005,Provavel,"divergencia entre versoes; comparar por nome/descricao, nao so pelo ID"
+T1070.004,J-06;J-07;J-08,ativa,File Deletion,ativa,File Deletion,ativa,File Deletion,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1071.001,J-06;J-07,ativa,Web Protocols,ativa,Web Protocols,ativa,Web Protocols,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1071.002,J-06;J-08,ativa,File Transfer Protocols,ativa,File Transfer Protocols,ativa,File Transfer Protocols,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1072,J-06;J-08,ativa,Software Deployment Tools,ativa,Software Deployment Tools,ativa,Software Deployment Tools,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1078,J-06;J-08,ativa,Valid Accounts,ativa,Valid Accounts,ativa,Valid Accounts,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1078.003,J-07,ativa,Local Accounts,ativa,Local Accounts,ativa,Local Accounts,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1082,J-06;J-07;J-08,ativa,System Information Discovery,ativa,System Information Discovery,ativa,System Information Discovery,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1083,J-07,ativa,File and Directory Discovery,ativa,File and Directory Discovery,ativa,File and Directory Discovery,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1095,J-06,ativa,Non-Application Layer Protocol,ativa,Non-Application Layer Protocol,ativa,Non-Application Layer Protocol,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1106,J-07,ativa,Native API,ativa,Native API,ativa,Native API,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1110,J-06,ativa,Brute Force,ativa,Brute Force,ativa,Brute Force,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1112,J-07,ativa,Modify Registry,ativa,Modify Registry,ativa,Modify Registry,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1120,J-07,ativa,Peripheral Device Discovery,ativa,Peripheral Device Discovery,ativa,Peripheral Device Discovery,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1132.001,J-07,ativa,Standard Encoding,ativa,Standard Encoding,ativa,Standard Encoding,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1133,J-06;J-08,ativa,External Remote Services,ativa,External Remote Services,ativa,External Remote Services,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1135,J-07,ativa,Network Share Discovery,ativa,Network Share Discovery,ativa,Network Share Discovery,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1140,J-07,ativa,Deobfuscate/Decode Files or Information,ativa,Deobfuscate/Decode Files or Information,ativa,Deobfuscate/Decode Files or Information,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1189,J-06;J-08,ativa,Drive-by Compromise,ativa,Drive-by Compromise,ativa,Drive-by Compromise,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1190,J-06;J-08,ativa,Exploit Public-Facing Application,ativa,Exploit Public-Facing Application,ativa,Exploit Public-Facing Application,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1218.003,J-07,ativa,CMSTP,ativa,CMSTP,ativa,CMSTP,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1219,J-06,ativa,Remote Access Software,ativa,Remote Access Software,ativa,Remote Access Tools,nome mudou entre versoes,Provavel,"divergencia entre versoes; comparar por nome/descricao, nao so pelo ID"
+T1480,J-07,ativa,Execution Guardrails,ativa,Execution Guardrails,ativa,Execution Guardrails,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1480.001,J-06;J-08,ativa,Environmental Keying,ativa,Environmental Keying,ativa,Environmental Keying,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1482,J-06,ativa,Domain Trust Discovery,ativa,Domain Trust Discovery,ativa,Domain Trust Discovery,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1484.001,J-06;J-07,ativa,Group Policy Modification,ativa,Group Policy Modification,ativa,Group Policy Modification,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1485,J-06;J-08,ativa,Data Destruction,ativa,Data Destruction,ativa,Data Destruction,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1486,J-06;J-07;J-08;caso,ativa,Data Encrypted for Impact,ativa,Data Encrypted for Impact,ativa,Data Encrypted for Impact,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1489,J-06;J-07;J-08;caso,ativa,Service Stop,ativa,Service Stop,ativa,Service Stop,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1490,J-06;J-07;J-08;caso,ativa,Inhibit System Recovery,ativa,Inhibit System Recovery,ativa,Inhibit System Recovery,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1491.001,J-06;J-08,ativa,Internal Defacement,ativa,Internal Defacement,ativa,Internal Defacement,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1543.003,J-07,ativa,Windows Service,ativa,Windows Service,ativa,Windows Service,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1547,J-06;J-08,ativa,Boot or Logon Autostart Execution,ativa,Boot or Logon Autostart Execution,ativa,Boot or Logon Autostart Execution,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1547.004,J-07,ativa,Winlogon Helper DLL,ativa,Winlogon Helper DLL,ativa,Winlogon Helper DLL,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1548,J-06,ativa,Abuse Elevation Control Mechanism,ativa,Abuse Elevation Control Mechanism,ativa,Abuse Elevation Control Mechanism,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1548.002,J-07,ativa,Bypass User Account Control,ativa,Bypass User Account Control,ativa,Bypass User Account Control,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1555.003,J-06,ativa,Credentials from Web Browsers,ativa,Credentials from Web Browsers,ativa,Credentials from Web Browsers,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1560.001,J-06,ativa,Archive via Utility,ativa,Archive via Utility,ativa,Archive via Utility,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1562,J-06,ativa,Impair Defenses,ativa,Impair Defenses,revogada -> T1685,Impair Defenses,na v20.1: revogada -> T1685,Provavel,"divergencia entre versoes; comparar por nome/descricao, nao so pelo ID"
+T1562.001,J-06,ativa,Disable or Modify Tools,ativa,Disable or Modify Tools,revogada -> T1685,Disable or Modify Tools,na v20.1: revogada -> T1685,Provavel,"divergencia entre versoes; comparar por nome/descricao, nao so pelo ID"
+T1566,J-06;J-08,ativa,Phishing,ativa,Phishing,ativa,Phishing,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1567,J-06;J-08,ativa,Exfiltration Over Web Service,ativa,Exfiltration Over Web Service,ativa,Exfiltration Over Web Service,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1567.002,J-06;J-08,ativa,Exfiltration to Cloud Storage,ativa,Exfiltration to Cloud Storage,ativa,Exfiltration to Cloud Storage,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1569.002,J-06;J-07,ativa,Service Execution,ativa,Service Execution,ativa,Service Execution,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1572,J-06;J-08,ativa,Protocol Tunneling,ativa,Protocol Tunneling,ativa,Protocol Tunneling,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1573.001,J-07,ativa,Symmetric Cryptography,ativa,Symmetric Cryptography,ativa,Symmetric Cryptography,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1614.001,J-06;J-07;J-08,ativa,System Language Discovery,ativa,System Language Discovery,ativa,System Language Discovery,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1622,J-07,ativa,Debugger Evasion,ativa,Debugger Evasion,ativa,Debugger Evasion,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1680,J-07,inexistente,,inexistente,,ativa,Local Storage Discovery,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1685,J-07,inexistente,,inexistente,,ativa,Disable or Modify Tools,,Confirmado,ID ativo e com o mesmo nome nas tres versoes
+T1688,J-07,inexistente,,inexistente,,ativa,Safe Mode Boot,,Confirmado,ID ativo e com o mesmo nome nas tres versoes

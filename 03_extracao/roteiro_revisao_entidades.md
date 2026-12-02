@@ -36,7 +36,8 @@ Fora da fila (o script não revisa estes tipos): DATA (14, classificadas em `cla
    - E-0064 Department of the Treasury ⊃ E-0071 OFAC (OFAC é um escritório do Tesouro; não são duplicata, são hierarquia)
 4. **E-0046 China: contexto quebrado.** O trecho exemplo é "Germany and (https://www China", artefato da extração do link em J-03. Conferir na página original de J-03 antes de aceitar.
 5. **E-0068 MITRE.** Aparece como autora do framework ATT&CK e de J-07, não como ator do caso. Aceitar com motivo "autor/mantenedor do ATT&CK" ou descartar como "sem papel no caso".
-6. **Técnicas T1680, T1685, T1688 (J-07).** IDs recentes do ATT&CK (não existiam na v13.1 usada por J-06). São válidas como menção de J-07; registrar no motivo a versão do ATT&CK da página de J-07. T1685 (Disable or Modify Tools) e E-0125 T1562.001 descrevem comportamento parecido em versões diferentes do framework: não fundir.
+6. **Técnicas T1680, T1685, T1688 (J-07).** IDs recentes do ATT&CK (não existiam na v13.1 usada por J-06). São válidas como menção de J-07; registrar no motivo a versão do ATT&CK da página de J-07.
+   - **Correção (L-07, 2026-12-02):** a versão anterior deste roteiro dizia para não fundir T1685 e T1562.001. Os dados oficiais do ATT&CK v20.1 registram T1562 e T1562.001 como revogadas por T1685, e T1070.001 por T1685.005. Para comparar J-06 (v13.1) com J-07 (v20.1), use `04_enriquecimento/tecnicas_versoes_attack.csv`.
 7. **Técnicas e CVEs vêm todas de J-06/J-07** (CISA e MITRE). Lembrete do relatório: as fontes do governo dos EUA não são independentes entre si.
 
 ## Sugestões por tipo
