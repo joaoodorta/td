@@ -1,6 +1,7 @@
 data_iso,objeto,natureza,observacao
 2020-01-05,J-06,evento_citado,"primeira atividade nos EUA, segundo CISA"
 2022-04-01,J-06,evento_citado,"inicio de periodo estatistico, segundo CISA"
+2023-03-16,J-08,metadado_fonte,Release Date CISA (texto preservado de J-08)
 2023-03-31,J-06,evento_citado,"fim de periodo estatistico, segundo CISA"
 2023-04-21,J-06,evento_citado,"atividade mais recente (AU), segundo CISA"
 2023-05-25,J-06,evento_citado,"atividade mais recente (EUA), segundo CISA"
