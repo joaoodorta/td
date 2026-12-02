@@ -33,7 +33,7 @@ add("PI-04", f"Video J-01 publicado em {up[:4]}-{up[4:6]}-{up[6:]} no canal '{in
     f"a publicacao de J-02 e J-04 e de 2024-02-20 (divergencia D-01, causa nao determinada); canal verificado segundo o YouTube: {ver if ver is not None else 'nao informado'}",
     "fato_observado", ["J-01"], "Confirmado", "n/a",
     "a data e metadado da plataforma; a oficialidade do canal ainda depende do vinculo com o site da NCA (ate la: Provavel)")
-BR = Path("02_derivados/metadados/busca_reversa.csv").exists() and len(Path("02_derivados/metadados/busca_reversa.csv").read_text().strip().splitlines()) > 1
+BR = __import__("subprocess").run([__import__("sys").executable, "scripts/validar_busca_reversa.py"], capture_output=True).returncode == 0
 imgs = list(Path("01_brutos/imagens").glob("*")) if Path("01_brutos/imagens").exists() else []
 add("PI-04", f"Proveniencia das imagens oficiais: {'coletadas, analise a revisar' if imgs else 'nao coletadas; nenhuma imagem analisada'}",
     "fato_observado", ["J-03", "J-05"], "Confirmado" if (imgs and BR) else "Inconclusivo", "n/a",

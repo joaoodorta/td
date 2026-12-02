@@ -1,3 +1,5 @@
 .venv/
 01_brutos/video/*.mp4
 01_brutos/video/*.webm
+__pycache__/
+*.pyc
