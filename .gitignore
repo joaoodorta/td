@@ -3,3 +3,4 @@
 01_brutos/video/*.webm
 __pycache__/
 *.pyc
+.~lock.*#

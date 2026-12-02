@@ -26,4 +26,28 @@ coleta_utc = 2026-12-01T02:42:43Z
 - Identidade da pessoa na foto: segundo a legenda da NCA em J-03 ("Khoroshev (pictured)").
   Não verificada de forma independente. Nenhuma comparação facial foi feita.
 - Descrição visual (analista, a confirmar olhando o arquivo): [o que você vê, sem identificar ninguém].
-- Metadados (ExifTool): [há ou não; campos].
+- Metadados (ExifTool):
+ExifTool Version Number         : 13.25
+File Name                       : J-03_img01.jpg
+Directory                       : .
+File Size                       : 78 kB
+File Modification Date/Time     : 2026:12:01 09:28:06-03:00
+File Access Date/Time           : 2026:12:01 09:30:25-03:00
+File Inode Change Date/Time     : 2026:12:01 09:28:06-03:00
+File Permissions                : -r--r--r--
+File Type                       : JPEG
+File Type Extension             : jpg
+MIME Type                       : image/jpeg
+JFIF Version                    : 1.01
+Resolution Unit                 : inches
+X Resolution                    : 96
+Y Resolution                    : 96
+Image Width                     : 843
+Image Height                    : 1156
+Encoding Process                : Baseline DCT, Huffman coding
+Bits Per Sample                 : 8
+Color Components                : 3
+Y Cb Cr Sub Sampling            : YCbCr4:2:0 (2 2)
+Image Size                      : 843x1156
+Megapixels                      : 0.975
+
