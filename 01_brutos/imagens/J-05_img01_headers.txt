@@ -1,0 +1,19 @@
+HTTP/2 200 
+content-type: image/jpeg
+content-length: 14628
+accept-ranges: bytes
+date: Wed, 02 Dec 2026 20:19:18 GMT
+server: AmazonS3
+last-modified: Wed, 19 Aug 2026 15:56:14 GMT
+etag: "ab2eefe53c2ce45bf1b89e4d1cdaca1e"
+via: 1.1 c999d63f832a945102694145a93c179c.cloudfront.net (CloudFront)
+alt-svc: h3=":443"; ma=86400
+x-xss-protection: 1; mode=block
+x-frame-options: DENY
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-cache: Miss from cloudfront
+x-amz-cf-pop: MIA50-P1
+x-amz-cf-id: hqsYrI3qy6Qyj7K_Fk0vDV_HdB5ZCrpZnXWY3WO93LZE1VBxBGW_Nw==
+

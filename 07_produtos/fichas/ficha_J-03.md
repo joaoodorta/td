@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-03
 
-Gerada em 2026-12-02T20:07:28Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T20:19:52Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): Google Lens, Google Lens (resumo gerado por IA), NCA, derivado do projeto
 - URL(s): , https://lens.google.com, https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned, https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned
@@ -21,5 +21,6 @@ https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanction
 | F-0055 | 2026-12-02T11:20:00Z | firefox | Mozilla Firefox 153.8.0esr | recursos da pagina salva (pasta compactada) | 01_brutos/paginas/J-03_firefox_files.tar.gz | 62629d1035efa43dae7d9ebfc1698b8791423f9a2f2cbf08bbb6f4cfe1cbce4f | 4500338 | OK | recursos da copia Firefox; hash do tar.gz |
 | F-0064 | 2026-12-02T17:39:16Z | firefox | Mozilla Firefox 153.8.0esr | captura integral manual da pagina de resultados | 02_derivados/metadados/busca_reversa_J-03_img01_lens.png | ff28e210baf64d5bde0a5def76b95e20c70f2bf764409e1cfc9bdf71d7913009 | 1906043 | OK | busca reversa de J-03_img01.jpg; data_utc = mtime do arquivo (registro posterior); visao geral de IA presente na pagina e ignorada; local do pesquisador exibido pelo Google tarjado (png) e substituido por [local removido] (html) antes do versionamento por ser dado pessoal; hash e tamanho sao do arquivo tarjado |
 | F-0065 | 2026-12-02T17:39:41Z | firefox | Mozilla Firefox 153.8.0esr | salvamento manual, pagina completa | 02_derivados/metadados/busca_reversa_J-03_img01_lens.html | cc024116c532ac95c575e7c3a811652524c9f5d719fc085ccd49eb9e76a36be4 | 1855435 | OK | busca reversa de J-03_img01.jpg; data_utc = mtime do arquivo (registro posterior); visao geral de IA presente na pagina e ignorada; local do pesquisador exibido pelo Google tarjado (png) e substituido por [local removido] (html) antes do versionamento por ser dado pessoal; hash e tamanho sao do arquivo tarjado |
+| F-0069 | 2026-12-02T20:19:43Z | edicao manual |  |  | 02_derivados/metadados/errata_manifesto.md | f2ad1e7f8cd7a98081fde547227173d64f21789039150f4dc9d56fd2226645d1 | 1578 | OK | correcoes de F-0045 (J-05) e F-0046/F-0047 (J-03); ver o arquivo |
 
 Responsável pela coleta: ____________________   Revisor: ____________________   Data: ____________

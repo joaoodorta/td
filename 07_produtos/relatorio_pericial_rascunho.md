@@ -1,6 +1,6 @@
 # Relatório técnico-pericial: Operação “Cronos Brasil” (RASCUNHO)
 
-Gerado em 2026-12-02T20:07:28Z UTC; repositório no commit `9a7f633`. **Rascunho: todo conteúdo é proposta até revisão humana.**
+Gerado em 2026-12-02T20:19:52Z UTC; repositório no commit `50c17c6`. **Rascunho: todo conteúdo é proposta até revisão humana.**
 
 O caso brasileiro é **hipotético** e os indicadores do caso são **sintéticos**. Os objetos institucionais são reais e públicos.
 
@@ -20,14 +20,14 @@ Verificar se os objetos do caso convergem com informações públicas sobre o Lo
 |---|---|---|---|---|
 | J-01 | NCA (YouTube) | https://www.youtube.com/watch?v=qxsQ73uFFZc | 12 | 2026-12-01T02:42:31Z |
 | J-02 | NCA | https://www.nationalcrimeagency.gov.uk/news/nca-leads-international-investigation-targeting-worlds-most-harmful-ransomware-group | 7 | 2026-12-01T02:30:26Z |
-| J-03 | NCA | https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned | 13 | 2026-12-01T02:30:30Z |
+| J-03 | NCA | https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned | 14 | 2026-12-01T02:30:30Z |
 | J-04 | DOJ | https://www.justice.gov/archives/opa/pr/us-and-uk-disrupt-lockbit-ransomware-variant | 7 | 2026-12-01T02:30:35Z |
-| J-05 | US Treasury | https://home.treasury.gov/news/press-releases/jy2326 | 6 | 2026-12-01T02:30:55Z |
+| J-05 | US Treasury | https://home.treasury.gov/news/press-releases/jy2326 | 9 | 2026-12-01T02:30:55Z |
 | J-06 | CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a | 5 | 2026-12-01T02:30:59Z |
 | J-07 | MITRE ATT&CK | https://attack.mitre.org/software/S1202/ | 5 | 2026-12-01T02:31:03Z |
 | J-08 | CISA | https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a | 6 | 2026-12-01T03:58:16Z |
 
-Integridade na geração: 65 arquivo(s) OK; 0 fora de OK. Fichas de aquisição em `07_produtos/fichas/`.
+Integridade na geração: 69 arquivo(s) OK; 0 fora de OK. Fichas de aquisição em `07_produtos/fichas/`.
 
 ## 4. Metodologia e ferramentas
 | Ferramenta | Versão |
@@ -38,6 +38,7 @@ Integridade na geração: 65 arquivo(s) OK; 0 fora de OK. Fichas de aquisição 
 | classificar_datas.py | python 3.13.5; pandas 3.1.2 |
 | comparar_pai.py | python 3.13.5; pandas 3.1.2 |
 | curl | 8.14.1 |
+| edicao manual |  |
 | exiftool | 13.25 |
 | ffmpeg | 7.1.5-0+deb13u1 |
 | ffprobe | 7.1.5-0+deb13u1 |

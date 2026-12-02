@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-06
 
-Gerada em 2026-12-02T20:07:28Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T20:19:52Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): CISA
 - URL(s): https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a

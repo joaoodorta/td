@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-01
 
-Gerada em 2026-12-02T20:07:28Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T20:19:52Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): NCA (YouTube), derivado do projeto
 - URL(s): , https://www.youtube.com/watch?v=qxsQ73uFFZc
