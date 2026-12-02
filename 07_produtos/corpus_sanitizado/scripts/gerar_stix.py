@@ -81,7 +81,7 @@ bundle = stix2.Bundle(objects=[TLP, ident] + obs[1:] + [rep])
 txt = bundle.serialize(pretty=True)
 stix2.parse(txt, allow_custom=False, version="2.1")          # confere que o pacote e valido
 
-prob = [n for n in ("[PESSOA-01]", "[PERSONA-01]", "dmitry", "[PESSOA-01]") if n in txt.lower()]
+prob = [n for n in ("[PESSOA-01]", "[PERSONA-01]", "[PESSOA-01]", "[PESSOA-01]") if n in txt.lower()]
 if prob:
     sys.exit(f"VAZAMENTO de dado pessoal no pacote: {prob}")
 if re.search(r"SINTETICO|\bS-0\d\b", txt):

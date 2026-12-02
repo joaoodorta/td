@@ -6,7 +6,7 @@ import pandas as pd
 
 OUT = Path("07_produtos/corpus_sanitizado")
 MAP = [("Dmitry Yuryevich Khoroshev", "[PESSOA-01]"), ("Dmitry Khoroshev", "[PESSOA-01]"),
-       ("Khoroshev", "[PESSOA-01]"), ("Yuryevich", "[PESSOA-01]"), ("LockBitSupp", "[PERSONA-01]")]
+       ("Khoroshev", "[PESSOA-01]"), ("Yuryevich", "[PESSOA-01]"), ("LockBitSupp", "[PERSONA-01]"), ("Dmitry", "[PESSOA-01]")]
 LOOK = {k.lower(): v for k, v in MAP}
 PAT = re.compile("|".join(re.escape(k) for k, _ in MAP), re.I)
 sub = lambda s: PAT.sub(lambda m: LOOK[m.group(0).lower()], s)
@@ -23,7 +23,7 @@ ARQ = [
     "07_produtos/POP_01_preservacao_correlacao.md", "07_produtos/POP_02_validacao_perfis_imagens_videos.md",
 ] + sorted(str(p) for p in Path("scripts").glob("*.py") if p.name != "sanitizar_corpus.py") \
   + sorted(str(p) for p in Path("scripts").glob("*.sh"))
-DROP = {"contexto", "contexto_exemplo", "frase"}
+DROP = {"contexto", "contexto_exemplo", "frase", "trecho_fonte"}
 
 if OUT.exists():
     for f in OUT.rglob("*"):
@@ -50,7 +50,7 @@ for rel in ARQ:
 Contém tabelas derivadas, scripts e POPs. NÃO contém: páginas, PDFs, vídeo, quadros, imagens, textos extraídos de terceiros,
 nem a coluna de contexto das entidades.
 Nomes de pessoa e pseudônimo foram substituídos por [PESSOA-01] e [PERSONA-01]; a chave fica no repositório privado.
-Nos scripts, as cópias refletem essa substituição (uma constante de nome em `curar_auto.py` fica mascarada).
+Os scripts aqui são cópias para leitura: constantes que continham nomes foram mascaradas e podem não executar igual ao original. A coluna `trecho_fonte` (citações das fontes) também foi removida.
 Entidades de origem: `{ENT}`{' (RASCUNHO, sem curadoria humana)' if 'auto' in ENT else ''}.
 Os indicadores do caso são sintéticos. Os hashes de cada arquivo estão em MANIFESTO_CORPUS.csv.
 Decisão final sobre o que publicar: orientador (LGPD, lacuna L-10).
