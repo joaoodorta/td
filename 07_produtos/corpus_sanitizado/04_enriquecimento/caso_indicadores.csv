@@ -1,0 +1,6 @@
+id_caso,cenario,tipo,valor_neutralizado,onde_encontrado,origem_do_dado,discriminante
+S-01,A_convergente,TECNICA,T1486,equipamento corporativo (hipotetico),SINTETICO,baixo
+S-02,A_convergente,TECNICA,T1490,equipamento corporativo (hipotetico),SINTETICO,baixo
+S-03,A_convergente,TECNICA,T1489,equipamento corporativo (hipotetico),SINTETICO,baixo
+S-04,B_imitacao,DOMINIO,resgate-exemplo[.]invalid,nota de resgate (hipotetico),SINTETICO,alto
+S-05,B_imitacao,HASH_SHA256,0000000000000000000000000000000000000000000000000000000000000000,amostra inexistente (hipotetico),SINTETICO,alto

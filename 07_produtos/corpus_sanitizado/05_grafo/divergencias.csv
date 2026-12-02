@@ -1,0 +1,7 @@
+id,tema,fonte_a,valor_a,fonte_b,valor_b,tratamento
+D-01,data de publicacao,J-02 e J-04 (NCA e DOJ),2024-02-20,J-01 (YouTube),2024-02-29,registrar sem concluir a causa
+D-02,versao do ATT&CK,J-06,13.1,J-07,20.1,limita a comparacao de IDs entre fontes
+D-03,versao do ATT&CK,J-08,12,J-07,20.1,idem
+D-04,ID de tecnica no mesmo advisory,J-08 texto,T1078 e T1567,J-08 link,t1078/002 e t1567/002,usar o ID do texto e registrar a divergencia
+D-05,GUID da interface COM,J-08 trecho 1,ultimo grupo com 11 caracteres,J-08 exemplo,ultimo grupo com 12 caracteres,divergencia interna da fonte; registrar as duas formas
+D-06,atualizacao da pagina,J-04,publicado em 2024-02-20,J-04 (Updated),2025-02-06,usar a publicacao na cronologia e registrar a atualizacao

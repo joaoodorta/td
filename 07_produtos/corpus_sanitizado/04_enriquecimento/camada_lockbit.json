@@ -1,0 +1,322 @@
+{
+  "name": "LockBit - J-06 x J-07 (fontes p\u00fablicas)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "T\u00e9cnicas citadas nas fontes p\u00fablicas preservadas. Verde: ambas; laranja: s\u00f3 CISA; azul: s\u00f3 MITRE.",
+  "techniques": [
+    {
+      "techniqueID": "T1003",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1003.001",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1021.001",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1021.002",
+      "color": "#31a354",
+      "comment": "Fontes preservadas: ambas. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1027",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1027.002",
+      "color": "#31a354",
+      "comment": "Fontes preservadas: ambas. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1046",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1048",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1057",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1059.001",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1059.003",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1070.001",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1070.004",
+      "color": "#31a354",
+      "comment": "Fontes preservadas: ambas. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1071.001",
+      "color": "#31a354",
+      "comment": "Fontes preservadas: ambas. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1071.002",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1072",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1078",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1078.003",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1082",
+      "color": "#31a354",
+      "comment": "Fontes preservadas: ambas. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1083",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1095",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1106",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1110",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1112",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1120",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1132.001",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1133",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1135",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1140",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1189",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1190",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1218.003",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1219",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1480",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1480.001",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1482",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1484.001",
+      "color": "#31a354",
+      "comment": "Fontes preservadas: ambas. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1485",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1486",
+      "color": "#31a354",
+      "comment": "Fontes preservadas: ambas. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1489",
+      "color": "#31a354",
+      "comment": "Fontes preservadas: ambas. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1490",
+      "color": "#31a354",
+      "comment": "Fontes preservadas: ambas. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1491.001",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1543.003",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1547",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1547.004",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1548",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1548.002",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1555.003",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1560.001",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1562",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1562.001",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1566",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1567",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1567.002",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1569.002",
+      "color": "#31a354",
+      "comment": "Fontes preservadas: ambas. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1572",
+      "color": "#fdae6b",
+      "comment": "Fontes preservadas: so_J06. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1573.001",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1614.001",
+      "color": "#31a354",
+      "comment": "Fontes preservadas: ambas. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1622",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1680",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1685",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    },
+    {
+      "techniqueID": "T1688",
+      "color": "#9ecae1",
+      "comment": "Fontes preservadas: so_J07. Mapeamento de comportamento documentado pelas fontes, n\u00e3o do caso."
+    }
+  ]
+}
