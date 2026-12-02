@@ -235,13 +235,35 @@ O grafo (`05_grafo/`) distingue quatro classes de aresta, e o recorte da Figura 
 
 ## 9. Conclusão
 
-> *Proposta para revisão do pesquisador.*
+> *Versão redigida pelo assistente, para correção do pesquisador.*
 
-Com base exclusivamente nos elementos preservados, **não é possível afirmar nem excluir** que o caso converge com o LockBit real (H1), que é imitação ou reutilização de marca (H2) ou que é falsa atribuição (H3).
+### 9.1 Resposta à autoridade
 
-As três técnicas do caso coincidem com as atribuídas ao LockBit pelas três fontes técnicas (CISA AA23-165A, CISA AA23-075A e MITRE S1202), e a coincidência se mantém nas versões 12.1, 13.1 e 20.1 do ATT&CK. Essas técnicas, porém, são de baixo poder discriminante e comuns a quase todo ransomware, de modo que a correlação não passa de **Possível**. Os indicadores que poderiam discriminar (domínio e hash) não constam nas fontes públicas. A referência a LockBitSupp na mensagem do caso não aproxima o caso do grupo real: as fontes oficiais vinculam a persona a uma pessoa determinada, mas um imitador poderia reproduzir o pseudônimo da mesma forma que a marca.
+Com base exclusivamente nos elementos preservados, **não é possível afirmar nem excluir** que o caso converge com o LockBit real (H1), que é imitação ou reutilização de marca (H2) ou que é falsa atribuição (H3). As três hipóteses permanecem **Inconclusivo**. Esse resultado não decorre de falta de esforço de coleta: decorre de que os elementos do caso disponíveis em fontes abertas não têm poder discriminante suficiente para separar as hipóteses.
 
-A distinção entre H1, H2 e H3 depende de diligências fora do alcance das fontes abertas: a preservação forense do equipamento e da mensagem originais (L-01, L-02), a análise de amostras por perito (L-05), os registros de conexão por ordem judicial (L-04) e a consulta às agências estrangeiras (L-03).
+### 9.2 Fundamentos
+
+**O que converge.** As três técnicas do caso (T1486, T1490 e T1489) aparecem nas três fontes técnicas sobre o LockBit (CISA AA23-165A, CISA AA23-075A e MITRE S1202), e a coincidência se mantém nas versões 12.1, 13.1 e 20.1 do ATT&CK, conferidas contra os dados oficiais. A convergência é real e verificável.
+
+**Por que a convergência não basta.** Cifrar dados, apagar cópias de sombra e parar serviços são comportamentos de quase todo ransomware. Uma coincidência que também ocorreria se o caso fosse de outra família, ou de um imitador, não distingue H1 de H2 ou H3; por isso a correlação não passa de **Possível**. Os dois indicadores que poderiam discriminar (o domínio e o hash do caso) não constam em nenhuma fonte pública, e essa ausência é neutra: não sustenta nem exclui atribuição.
+
+**O pseudônimo e a marca.** A mensagem do caso cita LockBitSupp. As fontes oficiais (NCA e Tesouro dos EUA) afirmam que essa persona é operada por uma pessoa determinada, e essa afirmação foi registrada como informação externa, não como conclusão própria. Ela não aproxima o caso do grupo real: pseudônimo, logotipo, nota de resgate e extensão de arquivo são justamente os elementos que um imitador reproduz com menos custo, e o método proíbe atribuir com base neles. Depois da Operação Cronos (fevereiro de 2024), com a infraestrutura do grupo apreendida e a persona exposta publicamente, o uso da marca por terceiros é uma alternativa que não pode ser descartada sem evidência técnica do próprio caso.
+
+**As fontes.** O contexto institucional está bem estabelecido: os 8 objetos estão preservados com hash, o canal do vídeo foi vinculado ao site oficial da NCA, e as datas e divergências entre órgãos foram registradas. Mas a base é estreita em independência: quatro fontes são do governo dos EUA e as do Reino Unido tratam da mesma operação coordenada. Uma convergência entre elas é, em boa parte, a mesma informação contada por órgãos parceiros.
+
+### 9.3 O que mudaria a conclusão
+
+A distinção entre as hipóteses depende de evidência do próprio caso, que fontes abertas não fornecem:
+
+1. **Preservação forense do equipamento e da mensagem originais** (L-01, L-02). Hash, metadados e artefatos reais permitiriam comparar indicadores de alto poder discriminante.
+2. **Análise de amostra por perito em ambiente isolado** (L-05). A comparação do binário com amostras conhecidas do LockBit 3.0 (construtor, configuração, estrutura da nota) é o elemento mais capaz de separar H1 de H2: segundo J-06, desde setembro de 2022 o construtor do LockBit 3.0 vazado permite que operadores de fora do grupo gerem o ransomware (“Non-LockBit affiliates able to use LockBit 3.0 after its builder was leaked”). Assim, mesmo uma amostra idêntica à do LockBit 3.0 não bastaria para H1, e a análise teria de buscar o que distingue a operação do grupo (configuração, infraestrutura, canal de negociação).
+3. **Registros de conexão por ordem judicial** (L-04) e **consulta às agências estrangeiras** por canal formal (L-03), para verificar a infraestrutura e a autenticidade da comunicação.
+
+Se essas diligências produzirem indicadores discriminantes coincidentes com o LockBit (por exemplo, hash de amostra ou infraestrutura conhecida), H1 poderia subir para Provável; se apontarem construtor vazado ou infraestrutura sem relação com o grupo, H2 ganharia sustentação; indícios de plantio deliberado de marcas do LockBit sustentariam H3.
+
+### 9.4 Contribuição do método
+
+Do ponto de vista do Trabalho de Diplomação, o resultado inconclusivo é também um resultado sobre o framework: ele impediu que a coincidência de técnicas genéricas e a presença de um pseudônimo conhecido fossem lidas como atribuição. Contribuíram para isso a separação entre informação externa, correlação e conclusão; a exigência de trecho literal e atribuição para qualquer relação declarada; a revisão humana de cada entidade; a conferência de versões do ATT&CK, que corrigiu uma subestimação da concordância entre fontes; e o registro explícito de divergências, erratas e lacunas. O mesmo processo também expôs riscos que a literatura de OSINT costuma omitir, como as ferramentas gravarem dados do próprio investigador (localização e endereço IP) nos artefatos preservados.
 
 ## 10. Ressalvas
 
