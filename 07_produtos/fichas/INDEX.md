@@ -1,6 +1,6 @@
 # Índice das fichas de aquisição
 
-Gerado em 2026-12-02T19:20:13Z UTC.
+Gerado em 2026-12-02T20:07:28Z UTC.
 
 | Objeto | Arquivos | Fora de OK | Registro posterior à coleta |
 |---|---|---|---|

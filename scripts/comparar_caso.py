@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
+from pathlib import Path
 import pandas as pd
+CUR = Path("03_extracao/entidades.csv")
 caso = pd.read_csv("04_enriquecimento/caso_indicadores.csv", dtype=str).fillna("")
-ent = pd.read_csv("03_extracao/entidades_auto.csv", dtype=str).fillna("")  # troque por entidades.csv apos a curadoria
+ent = pd.read_csv(CUR if CUR.exists() else "03_extracao/entidades_auto.csv", dtype=str).fillna("")
+if not CUR.exists():
+    print("AVISO: entidades.csv nao existe; usando entidades_auto.csv (sem curadoria humana)")
 pub = ent[ent.tipo.isin(["TECNICA","HASH_SHA256","HASH_SHA1","HASH_MD5","IPV4","CVE"])
           & ~ent.revisado.str.startswith("descartado")].copy()
 pub["chave"] = pub.valor_normalizado.str.lower()

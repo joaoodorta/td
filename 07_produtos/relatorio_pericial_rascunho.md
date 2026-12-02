@@ -1,6 +1,6 @@
 # Relatório técnico-pericial: Operação “Cronos Brasil” (RASCUNHO)
 
-Gerado em 2026-12-02T19:20:13Z UTC; repositório no commit `72ced70`. **Rascunho: todo conteúdo é proposta até revisão humana.**
+Gerado em 2026-12-02T20:07:28Z UTC; repositório no commit `9a7f633`. **Rascunho: todo conteúdo é proposta até revisão humana.**
 
 O caso brasileiro é **hipotético** e os indicadores do caso são **sintéticos**. Os objetos institucionais são reais e públicos.
 
@@ -99,7 +99,6 @@ Procedimentos: POP-01 e POP-02 (`07_produtos/`). Escala de confiança: Confirmad
 | D-06 | atualizacao da pagina | J-04 | publicado em 2024-02-20 | J-04 (Updated) | 2025-02-06 | usar a publicacao na cronologia e registrar a atualizacao |
 
 ## 7. Limitações e pendências
-- Pendente: entidades.csv curado existe
 - Indicadores do caso sintéticos; técnicas genéricas são comuns a quase todo ransomware.
 - Versões do ATT&CK diferentes entre as fontes (12, 13.1 e 20.1) e escopos diferentes.
 - J-04, J-05, J-06 e J-08 vêm do governo dos EUA e não são independentes entre si.
