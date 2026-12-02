@@ -1,0 +1,20 @@
+# Ficha de aquisição e preservação: J-03
+
+Gerada em 2026-12-02T02:43:41Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+
+- Fonte(s): Google Lens (resumo gerado por IA), NCA, derivado do projeto
+- URL(s): , https://lens.google.com, https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned, https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned
+https://www.nationalcrimeagency.gov.uk/news/lockbit-leader-unmasked-and-sanctioned
+
+| Ficha | Data/hora UTC | Ferramenta | Versão | Parâmetros | Arquivo | SHA-256 | Bytes | Hash hoje | Obs. |
+|---|---|---|---|---|---|---|---|---|---|
+| F-0004 | 2026-12-01T02:30:30Z | curl | 8.14.1 | -sSL -D | 01_brutos/paginas/J-03.html | 3c2a2b3d779e25c77b2b62a6f0b2e2436e017d5ab6ac8f1ba0cce55761eb03d3 | 195 | OK |  |
+| F-0005 | 2026-12-01T02:30:30Z | curl | 8.14.1 | -sSL -D (cabecalhos) | 01_brutos/paginas/J-03_headers.txt | 034b3210679b374a1a816d62c5a54a9752bc90a680413465c8ec761c79bb5908 | 203 | OK |  |
+| F-0006 | 2026-12-01T02:30:30Z | chromium | Chromium 156.0.8078.114 built on Debian GNU/Linux 13 (trixie) | --headless --print-to-pdf --no-pdf-header-footer | 01_brutos/paginas/J-03.pdf | dd2221f29746ccb365459c963cd430fb56b050dbd4e630b2e725c4b7e029c506 | 3880013 | OK |  |
+| F-0028 | 2026-12-01T03:06:12Z | pdftotext | 25.03.0 | -layout | 03_extracao/texto/J-03.txt | a39bc2d55108ba44e7fad3bbf8ef87e7a6a24258620781ed9f228361d1baf226 | 11111 | OK | origem=01_brutos/paginas/J-03.pdf sha256=dd2221f29746ccb365459c963cd430fb56b050dbd4e630b2e725c4b7e029c506 |
+| F-0046 | 2026-12-01T12:28:06Z | pdfimages | 25.03.0 | -all | 01_brutos/imagens/J-03_img01.jpg | d6ad92abf7d6e55cb7383e16ff4ef0c33fa25f4aed0f10c83d9584c8f8b74b3c | 78478 | OK | extraida do PDF preservado (J-03.pdf sha256=dd2221f29746ccb365459c963cd430fb56b050dbd4e630b2e725c4b7e029c506); NAO e o arquivo original do servidor; legenda: COLE_A_LEGENDA |
+| F-0047 | 2026-12-01T12:28:07Z | exiftool | 13.25 | -json | 02_derivados/metadados/J-03_img01_exif.json | 9414d3f186448676384ebd45ae49bab5ff9b0f68348775cfb533f734681b79bf | 773 | OK |  |
+| F-0048 | 2026-12-01T12:33:55Z | Google Lens (IA) | nao informada | upload de J-03_img01.jpg | 02_derivados/metadados/busca_reversa.md | 9e995c37edeea5c192ab9f34057ba0d121a95beb6d0174da9d6b0cbf53b31ae5 | 939 | OK | texto gerado por IA a partir da imagem; interpretacao, nao resultado de busca; NAO usar como evidencia de identidade; data_utc = mtime do arquivo |
+| F-0049 | 2026-12-02T02:16:03Z | exiftool | 13.25 | exiftool J-03_img01.jpg (saida em texto) | 02_derivados/metadados/exiftoolIMG.txt | 8375e892573be42e2d3c02fb8e550f2ca9127e83e4f08536f567832596e4c8a5 | 1012 | OK | metadados de 01_brutos/imagens/J-03_img01.jpg; nome fora do padrao ({objeto}_{img}_exif); data_utc = mtime do arquivo |
+
+Responsável pela coleta: ____________________   Revisor: ____________________   Data: ____________
