@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-07
 
-Gerada em 2026-12-02T02:43:41Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-02T03:13:06Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): MITRE ATT&CK
 - URL(s): https://attack.mitre.org/software/S1202/
