@@ -1,6 +1,6 @@
 # Relatório técnico-pericial: Operação “Cronos Brasil”
 
-**Versão 1 (texto redigido).** Base: repositório com 78 registros no manifesto de preservação, todos íntegros na conferência de hash, e pré-verificação sem pendências. Este arquivo não é regenerado pelos scripts. O rascunho gerado automaticamente continua em `relatorio_pericial_rascunho.md`, e os números deste texto devem ser conferidos com ele após qualquer nova coleta.
+**Versão 1.** Base: 78 registros no manifesto de preservação, todos íntegros na conferência de hash. Texto redigido (não regenerado pelos scripts); após nova coleta, conferir os números com `relatorio_pericial_rascunho.md`.
 
 > O caso brasileiro é **hipotético** e os indicadores do caso são **sintéticos**. Os objetos institucionais (J-01 a J-08) são reais e públicos. Trechos marcados como *proposta* dependem de revisão do pesquisador e do orientador.
 
@@ -38,52 +38,34 @@ O exame mantém separadas três camadas: o que as fontes públicas dizem (inform
 
 ### 3.2 Material complementar coletado durante o exame
 
-| Registro | Conteúdo | Finalidade |
-|---|---|---|
-| F-0066 a F-0068 | Imagem do comunicado J-05, cabeçalhos HTTP e metadados (ExifTool) | Proveniência da imagem oficial (PI-04) |
-| F-0064, F-0065 | Captura e página salva da busca reversa (Google Lens) da imagem de J-03 | Proveniência da imagem oficial (PI-04) |
-| F-0070 a F-0072 | Página oficial da NCA que incorpora vídeo do canal de J-01, cabeçalhos e metadados do vídeo incorporado | Oficialidade do canal (PI-04, lacuna L-08) |
-| F-0073 a F-0078 | Dados oficiais do ATT&CK Enterprise v12.1, v13.1 e v20.1 (STIX 2.1) e cabeçalhos | Conferência de IDs entre versões (PI-03, lacuna L-07) |
-| F-0069 | Errata do manifesto | Correção documentada de registros anteriores (ver 3.3) |
+Para PI-04: imagem de J-05 com cabeçalhos HTTP e metadados (F-0066 a F-0068); busca reversa da imagem de J-03 (F-0064, F-0065); página oficial da NCA que incorpora vídeo do canal de J-01 (F-0070 a F-0072, lacuna L-08). Para PI-03: dados oficiais do ATT&CK Enterprise v12.1, v13.1 e v20.1 em STIX 2.1 (F-0073 a F-0078, lacuna L-07). F-0069 é a errata do manifesto (3.3).
 
 ### 3.3 Integridade
 
 Cada arquivo preservado tem registro no manifesto (`02_derivados/metadados/manifesto.csv`) com fonte, URL, data e hora UTC, ferramenta, versão, parâmetros, SHA-256 e tamanho, e ficha de aquisição por objeto em `07_produtos/fichas/`. A conferência de hash dos 78 registros não encontrou arquivo ausente ou alterado.
 
-O manifesto só recebe acréscimos. Dois registros anteriores tinham erro e foram corrigidos por errata (F-0069), sem edição da linha original:
-
-- F-0045 era o resultado vazio do ExifTool sobre uma imagem de J-05 que nunca tinha sido coletada; a imagem foi coletada e analisada depois (F-0066 a F-0068).
-- F-0046 trazia texto de modelo não preenchido no lugar da legenda e a URL duplicada no campo de endereço.
-
-Quatro arquivos de grande porte (o vídeo J-01 e os três conjuntos de dados do ATT&CK) ficam fora do controle de versão, mas seus hashes estão no manifesto e podem ser conferidos contra nova cópia obtida das mesmas URLs.
+O manifesto só recebe acréscimos. Dois registros com erro foram corrigidos por errata (F-0069), sem edição da linha original: F-0045 era o resultado vazio do ExifTool sobre uma imagem de J-05 ainda não coletada (coletada depois, F-0066 a F-0068); F-0046 trazia texto de modelo no lugar da legenda e a URL duplicada. O vídeo J-01 e os três conjuntos do ATT&CK ficam fora do controle de versão por tamanho; seus hashes no manifesto permitem conferir nova cópia obtida das mesmas URLs.
 
 ## 4. Metodologia e ferramentas
 
 ### 4.1 Etapas
 
-O exame seguiu as sete etapas do plano de coleta: planejamento, preservação, extração, enriquecimento, fusão, validação e disseminação. Os procedimentos operacionais estão em `POP_01_preservacao_correlacao.md` e `POP_02_validacao_perfis_imagens_videos.md`, e o fluxo completo é refeito por `scripts/refazer_tudo.sh`, que confere o manifesto antes de regenerar grafo, matriz, fichas, relatório e pacote STIX.
+O exame seguiu as sete etapas do plano de coleta (planejamento, preservação, extração, enriquecimento, fusão, validação e disseminação), conforme `POP_01_preservacao_correlacao.md` e `POP_02_validacao_perfis_imagens_videos.md`. O fluxo é refeito por `scripts/refazer_tudo.sh`, que confere o manifesto antes de regenerar grafo, matriz, fichas, relatório e pacote STIX. Pontos que afetam a leitura dos achados:
 
-Pontos de método que afetam a leitura dos achados:
-
-- **Coleta redundante.** Páginas institucionais foram preservadas por `curl` (HTML e cabeçalhos), em PDF e, para J-02 a J-04, por cópia manual no Firefox com captura integral. O site da NCA responde 403 a requisições sem identificação de navegador; por isso os HTML de J-02 e J-03 obtidos por `curl` são inválidos e o texto desses objetos foi extraído do PDF.
-- **Extração e curadoria.** Entidades foram extraídas por regras do texto de J-02 a J-07, normalizadas e **revisadas uma a uma por revisor humano** (105 aceitas, com justificativa registrada). J-01 (vídeo) e J-08 não passaram pela extração de entidades; J-08 contribui com indicadores e técnicas.
-- **Relações declaradas.** Uma relação entre entidades só entra no grafo se uma fonte a afirmar, com trecho literal conferido automaticamente contra o texto preservado e atribuição explícita (“segundo a NCA…”). Coocorrência na mesma frase não gera relação.
-- **Dados do coletor.** Antes da publicação do repositório foram removidos dados pessoais do pesquisador que as ferramentas gravam sem aviso: a localização inserida pelo Google no rodapé da busca reversa (tarjada) e o endereço IP gravado pelo yt-dlp nas URLs de formatos do vídeo. Cada remoção alterou o hash do arquivo e está anotada no manifesto.
+- **Coleta redundante.** Páginas preservadas por `curl` (HTML e cabeçalhos), em PDF e, para J-02 a J-04, por cópia manual no Firefox. O site da NCA responde 403 a requisições sem identificação de navegador; o texto de J-02 e J-03 foi extraído do PDF.
+- **Extração e curadoria.** Entidades extraídas por regras do texto de J-02 a J-07, normalizadas e **revisadas uma a uma por revisor humano** (105 aceitas, com justificativa). J-01 e J-08 ficaram fora da extração; J-08 contribui com indicadores e técnicas.
+- **Relações declaradas.** Uma relação só entra no grafo se uma fonte a afirmar, com trecho literal conferido automaticamente contra o texto preservado e atribuição explícita (“segundo a NCA…”). Coocorrência não gera relação.
+- **Dados do coletor.** Foram removidos dados pessoais do pesquisador gravados sem aviso pelas ferramentas: a localização no rodapé da busca reversa do Google (tarjada) e o endereço IP nas URLs de formatos gravadas pelo yt-dlp. Cada remoção alterou o hash e está anotada no manifesto.
 
 ### 4.2 Ferramentas
 
 | Ferramenta | Versão | Uso |
 |---|---|---|
-| curl | 8.14.1 | Coleta de páginas, imagem de J-05 e dados do ATT&CK, com cabeçalhos HTTP |
-| Mozilla Firefox | 153.8.0esr | Cópia manual e captura integral de páginas; busca reversa |
-| Chromium | 156.0.8078.114 | Impressão de páginas em PDF |
-| yt-dlp | 2026.11.23 | Vídeo J-01 e metadados públicos de vídeos |
-| FFmpeg / ffprobe | 7.1.5 | Extração de quadros e metadados do vídeo |
-| Tesseract | 5.5.0 | OCR dos quadros (verificação cruzada da transcrição manual) |
-| pdftotext / pdfimages | 25.03.0 | Texto e imagens dos PDFs preservados |
-| ExifTool | 13.25 | Metadados de imagens e do vídeo |
-| Google Lens | não informada | Busca reversa de imagem (a visão geral gerada por IA foi ignorada) |
-| Python, pandas, Matplotlib, stix2 | Python 3.13.5; pandas 3.1.2 | Normalização, comparação, grafo, figuras e pacote STIX 2.1 |
+| curl; Firefox; Chromium | 8.14.1; 153.8.0esr; 156.0.8078.114 | Coleta com cabeçalhos HTTP; cópia manual e busca reversa; impressão em PDF |
+| yt-dlp; FFmpeg/ffprobe; Tesseract | 2026.11.23; 7.1.5; 5.5.0 | Vídeo J-01 e metadados; quadros; OCR (verificação da transcrição manual) |
+| pdftotext/pdfimages; ExifTool | 25.03.0; 13.25 | Texto e imagens dos PDFs; metadados de imagens e vídeo |
+| Google Lens | não informada | Busca reversa (visão geral gerada por IA ignorada) |
+| Python, pandas, Matplotlib, stix2 | 3.13.5; 3.1.2 | Normalização, comparação, grafo, figuras e STIX 2.1 |
 
 ### 4.3 Escala de confiança
 
@@ -138,7 +120,7 @@ Inferência, nível **Provável**. J-04, J-05, J-06 e J-08 são do governo dos E
 - T1219 mudou de nome (“Remote Access Software” → “Remote Access Tools”).
 - **As três técnicas do caso (T1486, T1490 e T1489) estão ativas e com o mesmo nome nas três versões**, de modo que a comparação com o caso não depende da versão.
 
-Comparar apenas IDs subestima a concordância entre as fontes: J-06 e J-07 têm 12 técnicas em comum depois de mapeadas as revogações, e não 11.
+Comparar só IDs subestimaria a concordância: J-06 e J-07 têm 12 técnicas em comum depois de mapeadas as revogações, e não 11.
 
 ![Figura 3](figuras/fig3_tecnicas_fontes.png)
 
@@ -154,13 +136,13 @@ Comparar apenas IDs subestima a concordância entre as fontes: J-06 e J-07 têm 
 | S-04 | Domínio | resgate-exemplo[.]invalid | alto | Não consta nas fontes | Inconclusivo |
 | S-05 | SHA-256 | valor fictício (zeros) | alto | Não consta nas fontes | Inconclusivo |
 
-As três coincidências são de técnicas de **baixo poder discriminante**: cifrar dados, apagar cópias de sombra e parar serviços são comportamentos de quase todo ransomware. A coincidência é compatível com o LockBit, mas também com imitação ou com outra família; por isso o nível máximo é Possível. Os dois indicadores de alto poder discriminante (domínio e hash) não aparecem nas fontes, o que **não exclui nem sustenta** atribuição.
+As três coincidências são de técnicas de **baixo poder discriminante**: cifrar dados, apagar cópias de sombra e parar serviços são comportamentos de quase todo ransomware, compatíveis com o LockBit, com imitação ou com outra família; por isso o nível máximo é Possível. Os dois indicadores de alto poder discriminante não aparecem nas fontes, o que **não exclui nem sustenta** atribuição.
 
 ### 5.4 PI-04: proveniência e contexto temporal
 
 **Vídeo (J-01).** Publicado em 2024-02-29 no canal “National Crime Agency” (`UCwcS_SzqIT9Ze0KfcxiE5sA`, @NationalCrimeAgency), nove dias depois dos comunicados da NCA e do DOJ (divergência D-01, causa não determinada). O vínculo do canal com a NCA foi estabelecido pelo próprio site oficial: a página “The NCA announces the disruption of LockBit with Operation Cronos” incorpora o vídeo “Op Cronos highlights reel”, publicado no mesmo canal (F-0070 a F-0072). Fato observado; **Confirmado** para o vínculo do canal. Limitação: o vídeo J-01 em si não aparece incorporado no site.
 
-**Imagem de J-03.** Extraída do PDF preservado (pdfimages). A página não tem legenda formal: o texto alternativo é “DK1” e a frase adjacente diz que a pessoa sancionada está “(pictured)”. O ExifTool encontrou apenas campos técnicos de JPEG, sem EXIF, XMP, IPTC, autor, software, datas de criação ou GPS. A busca reversa (Google Lens) retornou 15 domínios com páginas sobre o caso que usam a imagem ou recorte dela, entre eles o newsroom da NCA, The Guardian, WIRED, CNN, The Register e Krebs on Security; as demais correspondências visuais eram perfis e páginas comerciais sem relação com o caso, não listadas. Os resultados datados mais antigos são de 7 de maio de 2024, data do comunicado.
+**Imagem de J-03.** Extraída do PDF preservado (pdfimages). Sem legenda formal: o texto alternativo é “DK1” e a frase adjacente diz que a pessoa sancionada está “(pictured)”. O ExifTool encontrou só campos técnicos de JPEG, sem EXIF, XMP, IPTC, autor, software, datas ou GPS. A busca reversa (Google Lens) retornou 15 domínios com páginas sobre o caso (entre eles NCA, The Guardian, WIRED, CNN, The Register e Krebs on Security); as demais correspondências não tinham relação com o caso. Os resultados datados mais antigos são de 7 de maio de 2024, data do comunicado.
 
 **Imagem de J-05.** Baixada do servidor do Tesouro (F-0066). Também sem metadados de autoria. O servidor informa `last-modified` de 2026-08-19, posterior à publicação de 2024-05-07: a cópia servida hoje pode não ser byte a byte a publicada originalmente. A busca reversa desta imagem não foi feita (limitação declarada, L-09).
 
@@ -172,20 +154,14 @@ A ausência de metadados não prova adulteração nem autenticidade, e o resulta
 
 ### 5.5 PI-05: hipóteses
 
-| Hipótese | Enunciado | Nível |
-|---|---|---|
-| H1 | O caso converge com o LockBit real | Inconclusivo |
-| H2 | O caso é imitação ou reutilização de marca | Inconclusivo |
-| H3 | O caso é falsa atribuição | Inconclusivo |
-
-Nenhuma das três hipóteses tem evidência independente suficiente para ser sustentada ou excluída. O que o caso oferece (técnicas genéricas, pseudônimo e marca na mensagem) é exatamente o tipo de elemento que um imitador também reproduziria, e o método proíbe atribuir por logotipo, nota de resgate, extensão de arquivo ou pseudônimo. As diligências que poderiam mudar esse quadro estão na seção 8.
+As três hipóteses estão em **Inconclusivo**: H1, o caso converge com o LockBit real; H2, é imitação ou reutilização de marca; H3, é falsa atribuição. Nenhuma tem evidência independente suficiente para ser sustentada ou excluída. O que o caso oferece (técnicas genéricas, pseudônimo e marca na mensagem) é o que um imitador também reproduziria, e o método proíbe atribuir por logotipo, nota de resgate, extensão de arquivo ou pseudônimo.
 
 **Relação declarada pelas fontes.** Duas fontes afirmam que a pessoa nomeada (E-0073) opera a persona LockBitSupp:
 
 - J-03, segundo a NCA, no anúncio de sanções (modalidade: afirmação);
 - J-05, segundo o Tesouro dos EUA (OFAC), na designação de sanções (modalidade: designação).
 
-Informação externa; Confirmado **apenas quanto ao fato de as fontes afirmarem**. Acusação e sanção não são declaração de culpa, e as duas fontes não são independentes entre si (mesma operação coordenada). Essa relação também não liga o caso brasileiro ao LockBit: a menção a LockBitSupp na mensagem do caso é exatamente o elemento que um imitador poderia copiar.
+Informação externa; Confirmado **apenas quanto ao fato de as fontes afirmarem**. Acusação e sanção não são declaração de culpa, e as duas fontes não são independentes (mesma operação coordenada). A relação também não liga o caso brasileiro ao LockBit: a menção a LockBitSupp na mensagem é o elemento que um imitador copiaria.
 
 ### 5.6 PI-06: representação
 
@@ -200,8 +176,7 @@ O grafo (`05_grafo/`) distingue quatro classes de aresta, e o recorte da Figura 
 | ID | Tema | Fonte A | Valor A | Fonte B | Valor B | Tratamento |
 |---|---|---|---|---|---|---|
 | D-01 | Data de publicação | J-02 e J-04 | 2024-02-20 | J-01 (YouTube) | 2024-02-29 | Registrar sem concluir a causa |
-| D-02 | Versão do ATT&CK | J-06 | 13.1 | J-07 | 20.1 | Resolvida por conferência contra os dados oficiais (5.3) |
-| D-03 | Versão do ATT&CK | J-08 | 12 | J-07 | 20.1 | Idem |
+| D-02, D-03 | Versão do ATT&CK | J-06; J-08 | 13.1; 12 | J-07 | 20.1 | Resolvidas por conferência contra os dados oficiais (5.3) |
 | D-04 | ID de técnica no mesmo advisory | J-08, texto | T1078 e T1567 | J-08, link | t1078/002 e t1567/002 | Usar o ID do texto e registrar a divergência |
 | D-05 | GUID da interface COM | J-08, trecho 1 | último grupo com 11 caracteres | J-08, exemplo | último grupo com 12 caracteres | Divergência interna da fonte; registrar as duas formas |
 | D-06 | Atualização da página | J-04 | publicada em 2024-02-20 | J-04 (Updated) | 2025-02-06 | Usar a publicação na cronologia e registrar a atualização |
@@ -210,13 +185,7 @@ O grafo (`05_grafo/`) distingue quatro classes de aresta, e o recorte da Figura 
 
 ## 7. Limitações
 
-- Os indicadores do caso são sintéticos, e as técnicas coincidentes são comuns a quase todo ransomware.
-- As fontes dos EUA não são independentes entre si, e as do Reino Unido e dos EUA tratam da mesma operação coordenada. Não foram incluídas fontes defensivas independentes (relatórios de fornecedores) nem peças processuais (L-06).
-- J-01 e J-08 ficaram fora da extração de entidades; J-08 entra nas técnicas e indicadores.
-- A busca reversa foi feita só para a imagem de J-03; a de J-05 não foi feita (L-09).
-- O vídeo J-01 em si não aparece incorporado no site da NCA; o vínculo comprovado é o do canal (L-08).
-- As métricas do vídeo (visualizações, curtidas) são voláteis e valem só para a data da coleta.
-- Os dados do ATT&CK e o vídeo ficam fora do controle de versão por tamanho; a verificação depende de nova cópia das mesmas URLs.
+Os indicadores do caso são sintéticos, e as técnicas coincidentes são comuns a quase todo ransomware. A base de fontes é estreita em independência e não inclui relatórios de fornecedores nem peças processuais (L-06). J-01 e J-08 ficaram fora da extração de entidades. A proveniência das imagens é parcial (L-09) e o vínculo comprovado do vídeo é o do canal, não o do vídeo J-01 (L-08). As métricas do vídeo valem só para a data da coleta, e a verificação do vídeo e dos dados do ATT&CK depende de nova cópia das mesmas URLs (3.3).
 
 ## 8. Lacunas e diligências formais
 
@@ -237,31 +206,29 @@ O grafo (`05_grafo/`) distingue quatro classes de aresta, e o recorte da Figura 
 
 ### 9.1 Resposta à autoridade
 
-Com base exclusivamente nos elementos preservados, **não é possível afirmar nem excluir** que o caso converge com o LockBit real (H1), que é imitação ou reutilização de marca (H2) ou que é falsa atribuição (H3). As três hipóteses permanecem **Inconclusivo**. Esse resultado não decorre de falta de esforço de coleta: decorre de que os elementos do caso disponíveis em fontes abertas não têm poder discriminante suficiente para separar as hipóteses.
+Com base exclusivamente nos elementos preservados, **não é possível afirmar nem excluir** que o caso converge com o LockBit real (H1), que é imitação ou reutilização de marca (H2) ou que é falsa atribuição (H3). As três hipóteses permanecem **Inconclusivo**. O resultado não decorre de falta de esforço de coleta, e sim de que os elementos do caso disponíveis em fontes abertas não têm poder discriminante para separar as hipóteses.
 
 ### 9.2 Fundamentos
 
-**O que converge.** As três técnicas do caso (T1486, T1490 e T1489) aparecem nas três fontes técnicas sobre o LockBit (CISA AA23-165A, CISA AA23-075A e MITRE S1202), e a coincidência se mantém nas versões 12.1, 13.1 e 20.1 do ATT&CK, conferidas contra os dados oficiais. A convergência é real e verificável.
+**O que converge, e por que não basta.** As três técnicas do caso aparecem nas três fontes técnicas sobre o LockBit, em todas as versões do ATT&CK conferidas (5.3). A convergência é real e verificável, mas ocorreria também com outra família ou com um imitador; por isso não passa de **Possível**. A ausência do domínio e do hash do caso nas fontes públicas é neutra.
 
-**Por que a convergência não basta.** Cifrar dados, apagar cópias de sombra e parar serviços são comportamentos de quase todo ransomware. Uma coincidência que também ocorreria se o caso fosse de outra família, ou de um imitador, não distingue H1 de H2 ou H3; por isso a correlação não passa de **Possível**. Os dois indicadores que poderiam discriminar (o domínio e o hash do caso) não constam em nenhuma fonte pública, e essa ausência é neutra: não sustenta nem exclui atribuição.
+**O pseudônimo e a marca.** A afirmação oficial de que LockBitSupp é operada por pessoa determinada foi registrada como informação externa (5.5) e não aproxima o caso do grupo real: pseudônimo, logotipo, nota de resgate e extensão de arquivo são o que um imitador reproduz com menos custo. Depois da Operação Cronos (fevereiro de 2024), com a infraestrutura apreendida e a persona exposta, o uso da marca por terceiros não pode ser descartado sem evidência técnica do próprio caso.
 
-**O pseudônimo e a marca.** A mensagem do caso cita LockBitSupp. As fontes oficiais (NCA e Tesouro dos EUA) afirmam que essa persona é operada por uma pessoa determinada, e essa afirmação foi registrada como informação externa, não como conclusão própria. Ela não aproxima o caso do grupo real: pseudônimo, logotipo, nota de resgate e extensão de arquivo são justamente os elementos que um imitador reproduz com menos custo, e o método proíbe atribuir com base neles. Depois da Operação Cronos (fevereiro de 2024), com a infraestrutura do grupo apreendida e a persona exposta publicamente, o uso da marca por terceiros é uma alternativa que não pode ser descartada sem evidência técnica do próprio caso.
-
-**As fontes.** O contexto institucional está bem estabelecido: os 8 objetos estão preservados com hash, o canal do vídeo foi vinculado ao site oficial da NCA, e as datas e divergências entre órgãos foram registradas. Mas a base é estreita em independência: quatro fontes são do governo dos EUA e as do Reino Unido tratam da mesma operação coordenada. Uma convergência entre elas é, em boa parte, a mesma informação contada por órgãos parceiros.
+**As fontes.** O contexto institucional está bem estabelecido (objetos preservados com hash, canal do vídeo vinculado ao site da NCA, divergências registradas), mas a base é estreita em independência (5.2): a convergência entre as fontes é, em boa parte, a mesma informação contada por órgãos parceiros.
 
 ### 9.3 O que mudaria a conclusão
 
 A distinção entre as hipóteses depende de evidência do próprio caso, que fontes abertas não fornecem:
 
-1. **Preservação forense do equipamento e da mensagem originais** (L-01, L-02). Hash, metadados e artefatos reais permitiriam comparar indicadores de alto poder discriminante.
-2. **Análise de amostra por perito em ambiente isolado** (L-05). A comparação do binário com amostras conhecidas do LockBit 3.0 (construtor, configuração, estrutura da nota) é o elemento mais capaz de separar H1 de H2: segundo J-06, desde setembro de 2022 o construtor do LockBit 3.0 vazado permite que operadores de fora do grupo gerem o ransomware (“Non-LockBit affiliates able to use LockBit 3.0 after its builder was leaked”). Assim, mesmo uma amostra idêntica à do LockBit 3.0 não bastaria para H1, e a análise teria de buscar o que distingue a operação do grupo (configuração, infraestrutura, canal de negociação).
+1. **Preservação forense do equipamento e da mensagem originais** (L-01, L-02), para comparar indicadores de alto poder discriminante.
+2. **Análise de amostra por perito em ambiente isolado** (L-05), o elemento mais capaz de separar H1 de H2. Segundo J-06, desde setembro de 2022 o construtor vazado do LockBit 3.0 permite que operadores de fora do grupo gerem o ransomware (“Non-LockBit affiliates able to use LockBit 3.0 after its builder was leaked”); mesmo uma amostra idêntica não bastaria para H1, e a análise teria de buscar o que distingue a operação do grupo (configuração, infraestrutura, canal de negociação).
 3. **Registros de conexão por ordem judicial** (L-04) e **consulta às agências estrangeiras** por canal formal (L-03), para verificar a infraestrutura e a autenticidade da comunicação.
 
 Se essas diligências produzirem indicadores discriminantes coincidentes com o LockBit (por exemplo, hash de amostra ou infraestrutura conhecida), H1 poderia subir para Provável; se apontarem construtor vazado ou infraestrutura sem relação com o grupo, H2 ganharia sustentação; indícios de plantio deliberado de marcas do LockBit sustentariam H3.
 
 ### 9.4 Contribuição do método
 
-Do ponto de vista do Trabalho de Diplomação, o resultado inconclusivo é também um resultado sobre o framework: ele impediu que a coincidência de técnicas genéricas e a presença de um pseudônimo conhecido fossem lidas como atribuição. Contribuíram para isso a separação entre informação externa, correlação e conclusão; a exigência de trecho literal e atribuição para qualquer relação declarada; a revisão humana de cada entidade; a conferência de versões do ATT&CK, que corrigiu uma subestimação da concordância entre fontes; e o registro explícito de divergências, erratas e lacunas. O mesmo processo também expôs riscos que a literatura de OSINT costuma omitir, como as ferramentas gravarem dados do próprio investigador (localização e endereço IP) nos artefatos preservados.
+Para o Trabalho de Diplomação, o resultado inconclusivo é também um resultado sobre o framework: ele impediu que técnicas genéricas e um pseudônimo conhecido fossem lidos como atribuição. Contribuíram a separação entre informação externa, correlação e conclusão; a exigência de trecho literal e atribuição para relações declaradas; a revisão humana de cada entidade; a conferência de versões do ATT&CK; e o registro de divergências, erratas e lacunas. O processo também expôs um risco que a literatura de OSINT costuma omitir: ferramentas gravando dados do próprio investigador (localização e IP) nos artefatos preservados.
 
 ## 10. Ressalvas
 
@@ -273,15 +240,4 @@ Do ponto de vista do Trabalho de Diplomação, o resultado inconclusivo é tamb�
 
 ## 11. Anexos
 
-| Anexo | Local |
-|---|---|
-| Manifesto de preservação e errata | `02_derivados/metadados/manifesto.csv`, `errata_manifesto.md` |
-| Fichas de aquisição por objeto | `07_produtos/fichas/` |
-| Entidades revisadas | `03_extracao/entidades.csv` |
-| Grafo (nós, arestas, relações declaradas), linha do tempo e divergências | `05_grafo/` |
-| Matriz de evidências, convergência dos indicadores e lacunas | `06_validacao/` |
-| Conferência de versões do ATT&CK | `04_enriquecimento/tecnicas_versoes_attack.csv` |
-| Pacote STIX 2.1 | `07_produtos/stix/cronos_lockbit_v1.json` |
-| Corpus sanitizado | `07_produtos/corpus_sanitizado/` |
-| Figuras deste relatório | `07_produtos/figuras/` (geradas por `scripts/gerar_figuras.py`) |
-| Scripts | `scripts/` |
+Manifesto e errata (`02_derivados/metadados/`), fichas de aquisição (`07_produtos/fichas/`), entidades revisadas (`03_extracao/entidades.csv`), conferência de versões do ATT&CK (`04_enriquecimento/`), grafo, linha do tempo e divergências (`05_grafo/`), matriz de evidências e lacunas (`06_validacao/`), pacote STIX 2.1 (`07_produtos/stix/`), corpus sanitizado (`07_produtos/corpus_sanitizado/`), figuras (`07_produtos/figuras/`, geradas por `scripts/gerar_figuras.py`) e scripts (`scripts/`).

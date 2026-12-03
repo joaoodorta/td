@@ -13,7 +13,7 @@ html_p, pdf_p = src.with_suffix(".html"), src.with_suffix(".pdf")
 corpo = markdown.markdown(src.read_text(encoding="utf-8"), extensions=["tables", "fenced_code", "sane_lists"])
 
 CSS = """
-@page { size: A4; margin: 20mm 18mm 20mm 18mm;
+@page { size: A4; margin: 16mm 16mm 16mm 16mm;
         @bottom-right { content: counter(page) " / " counter(pages); } }
 body { font-family: "DejaVu Serif", Georgia, serif; font-size: 10.5pt; line-height: 1.45; color: #191919; }
 h1 { font-size: 18pt; margin: 0 0 6pt; } h2 { font-size: 13.5pt; margin: 18pt 0 6pt; border-bottom: 1px solid #ccc; padding-bottom: 2pt; }
@@ -25,7 +25,7 @@ th { background: #eee; } tr { page-break-inside: avoid; }
 td:first-child, th:first-child { white-space: nowrap; word-break: normal; }
 th { word-break: normal; hyphens: auto; }
 code { font-family: "DejaVu Sans Mono", monospace; font-size: 8pt; background: #f2f2f2; padding: 0 2px; word-break: break-all; }
-img { max-width: 100%; display: block; margin: 8pt auto 2pt; page-break-inside: avoid; }
+img { max-width: 100%; max-height: 92mm; display: block; margin: 8pt auto 2pt; page-break-inside: avoid; }
 p:has(> img) { page-break-inside: avoid; page-break-after: avoid; }
 em { color: #444; }
 """
