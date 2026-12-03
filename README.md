@@ -14,5 +14,5 @@ Versão de entrega: tag `td-entrega-v1`. Localização dos artefatos (Tabela 6.2
 - Custódia: `02_derivados/metadados/manifesto.csv` e `errata_manifesto.md`; fichas em `07_produtos/fichas/`
 - Entidades revisadas: `03_extracao/entidades.csv`; grafo e linha do tempo: `05_grafo/`; matriz e lacunas: `06_validacao/`
 - Relatório: `07_produtos/relatorio_pericial_v1.md` / `.pdf`; STIX 2.1: `07_produtos/stix/cronos_lockbit_v1.json`; corpus sanitizado: `07_produtos/corpus_sanitizado/`
-- Artigo: `shortPaperPreliminar_v3.docx` / `.pdf`; roteiro de rastreamento de aresta para a defesa: `07_produtos/roteiro_defesa_aresta.md`
+- Artigo: `shortPaperPreliminar_v4.docx` / `.pdf` (10 páginas; versão completa anterior: `shortPaperPreliminar_v3`); roteiro de rastreamento de aresta para a defesa: `07_produtos/roteiro_defesa_aresta.md`
 - Fora do repositório (tamanho): `01_brutos/video/J-01.mp4` e `01_brutos/attack/*.json`; conferir nova cópia pelo hash no manifesto.
