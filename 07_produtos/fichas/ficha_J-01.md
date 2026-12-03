@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-01
 
-Gerada em 2026-12-03T12:17:11Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-03T12:28:05Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): NCA, NCA (YouTube), derivado do projeto
 - URL(s): , https://www.nationalcrimeagency.gov.uk/the-nca-announces-the-disruption-of-lockbit-with-operation-cronos, https://www.youtube.com/watch?v=oLpROjfs_Tw, https://www.youtube.com/watch?v=qxsQ73uFFZc

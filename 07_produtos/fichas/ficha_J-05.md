@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: J-05
 
-Gerada em 2026-12-03T12:17:11Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-03T12:28:05Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): US Treasury, derivado do projeto
 - URL(s): , https://home.treasury.gov/news/press-releases/jy2326, https://home.treasury.gov/system/files/136/jy2326-dmitry.jpg
