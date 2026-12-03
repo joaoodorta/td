@@ -1,6 +1,6 @@
 # Ficha de aquisição e preservação: ATTACK
 
-Gerada em 2026-12-03T12:28:05Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
+Gerada em 2026-12-03T12:33:35Z (UTC) a partir de `02_derivados/metadados/manifesto.csv`.
 
 - Fonte(s): MITRE ATT&CK (attack-stix-data)
 - URL(s): https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-12.1.json, https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-13.1.json, https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.1.json

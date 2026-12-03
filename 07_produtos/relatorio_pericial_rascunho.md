@@ -1,6 +1,6 @@
 # Relatório técnico-pericial: Operação “Cronos Brasil” (RASCUNHO)
 
-Gerado em 2026-12-03T12:28:05Z UTC; repositório no commit `8611694`. **Rascunho: todo conteúdo é proposta até revisão humana.**
+Gerado em 2026-12-03T12:33:35Z UTC; repositório no commit `d1ff2cb`. **Rascunho: todo conteúdo é proposta até revisão humana.**
 
 O caso brasileiro é **hipotético** e os indicadores do caso são **sintéticos**. Os objetos institucionais são reais e públicos.
 
